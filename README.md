@@ -12,19 +12,19 @@
 
 4.  in git CMD, cd to C:\ms-archive
 
-5.  run the command: python ingest.py <file_path> <category> <product> <title> <custom_ia_identifier> --push
+5.  run the command: python ingest.py .<.file_path> .<.category> .<.product> .<.title> .<.custom_ia_identifier> --push
 
 6.  voila, it worked!
 
 # HOW DOES STEP 5 WORK:
 NOTE: can't contait spaces!
 
-.<file_path>, put in the name of the file: (for eg test.txt) NOTE: name can't contait spaces!
+.<.file_path>, put in the name of the file: (for eg test.txt) NOTE: name can't contait spaces!
 
-.<category>, put in anything you like.
+.<.category>, put in anything you like.
 
-.<product>, put in anything you like.
+.<.product>, put in anything you like.
 
-.<title>, title of the archive.org thing, put in anything you like.
+.<.title>, title of the archive.org thing, put in anything you like.
 
-.<custom_ia_identifier>, url of the archive.org link: (https://archive.org/details/<custom_ia_identifier>)
+.<.custom_ia_identifier>, url of the archive.org link: (https://archive.org/details/<custom_ia_identifier>)
