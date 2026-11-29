@@ -200,13 +200,13 @@
   </main>
 
   <script>
-    let allEntries = [];
+    let allEntries = new Array();
 
     function formatBytes(bytes) {
       if (!bytes || bytes === 0) return "0 B";
-      const units = ["B", "KB", "MB", "GB", "TB"];
+      const units = Array.of("B", "KB", "MB", "GB", "TB");
       const i = Math.floor(Math.log(bytes) / Math.log(1024));
-      return (bytes / Math.pow(1024, i)).toFixed(i === 0 ? 0 : 2) + " " + units[i];
+      return (bytes / Math.pow(1024, i)).toFixed(i === 0 ? 0 : 2) + " " + units.at(i);
     }
 
     function escapeHtml(str) {
@@ -225,8 +225,8 @@
     }
 
     function populateFilters(entries) {
-      const categories = [...new Set(entries.map(e => e.category).filter(Boolean))].sort();
-      const archs = [...new Set(entries.map(e => e.architecture).filter(Boolean))].sort();
+      const categories = Array.from(new Set(entries.map(e => e.category).filter(Boolean))).sort();
+      const archs = Array.from(new Set(entries.map(e => e.architecture).filter(Boolean))).sort();
 
       const catSelect = document.getElementById("categoryFilter");
       categories.forEach(c => {
@@ -255,7 +255,7 @@
         if (arch && item.architecture !== arch) return false;
         if (!query) return true;
 
-        const haystack = [
+        const haystack = Array.of(
           item.title,
           item.product,
           item.filename,
@@ -264,7 +264,7 @@
           item.hashes?.sha256,
           item.hashes?.sha1,
           item.hashes?.md5
-        ].filter(Boolean).join(" ").toLowerCase();
+        ).filter(Boolean).join(" ").toLowerCase();
 
         return haystack.includes(query);
       });
@@ -318,19 +318,22 @@
 
     async function init() {
       try {
-        const res = await fetch("catalog.json?v=" + Date.now());
+        const res = await fetch("./catalog.json?v=" + Date.now());
         if (!res.ok) throw new Error("Failed to load catalog.json");
         allEntries = await res.json();
-        allEntries.reverse(); // Show newest additions first
+        allEntries.reverse();
         populateFilters(allEntries);
         renderTable();
-} catch (err) {
-document.getElementById("stats").textContent = "Error loading catalog.json";
-document.getElementById("catalogBody").innerHTML =
-<tr><td colspan="7" class="empty">Could not load catalog.json. Make sure catalog.json is in the same folder on GitHub Pages.</td></tr>;
-}
-}
-document.getElementById("searchInput").addEventListener("input", renderTable);
-document.getElementById("categoryFilter").addEventListener("change", renderTable);
-document.getElementById("archFilter").addEventListener("change", renderTable);
-init();
+      } catch (err) {
+        document.getElementById("stats").textContent = "Error loading catalog.json";
+        document.getElementById("catalogBody").innerHTML =
+          `<tr><td colspan="7" class="empty">Could not load catalog.json.</td></tr>`;
+      }
+    }
+
+    document.getElementById("searchInput").addEventListener("input", renderTable);
+    document.getElementById("categoryFilter").addEventListener("change", renderTable);
+    document.getElementById("archFilter").addEventListener("change", renderTable);
+
+    init();
+  </script>
