@@ -48,5 +48,35 @@
         "download_url": "https://archive.org/download/ms-archive-test-final/win7ad.mp4"
       }
     ]
+  },
+  {
+    "id": "ms-archive-test-update-balmer",
+    "category": "test-update",
+    "product": "test, test-update",
+    "products": [
+      "test",
+      "test-update"
+    ],
+    "title": "balmer",
+    "filename": "balmer.mp4",
+    "kb": null,
+    "version": null,
+    "architecture": "unknown",
+    "language": "en-US",
+    "added_utc": "2026-11-29T14:46:25Z",
+    "size_bytes": 3547806,
+    "hashes": {
+      "sha256": "7ef45abe4015c25421b8a47d17a66c826e9a050870926511d2091892bbdb8a1c",
+      "sha1": "a243aa628c7c4b42cf45e61db548122882196ba5",
+      "md5": "5448a1193435567b12f48bc97cfa4d5c"
+    },
+    "mirrors": [
+      {
+        "host": "archive.org",
+        "identifier": "ms-archive-test-update",
+        "details_url": "https://archive.org/details/ms-archive-test-update",
+        "download_url": "https://archive.org/download/ms-archive-test-update/balmer.mp4"
+      }
+    ]
   }
 ]
