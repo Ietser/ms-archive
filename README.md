@@ -17,7 +17,7 @@
 6.  voila, it worked!
 
 # HOW DOES STEP 5 WORK:
-NOTE: can't contait spaces!
+
 
 .<.file_path>, put in the name of the file: (for eg test.txt) NOTE: name can't contait spaces!
 
@@ -28,3 +28,4 @@ NOTE: can't contait spaces!
 .<.title>, title of the archive.org thing, put in anything you like.
 
 .<.custom_ia_identifier>, url of the archive.org link: (https://archive.org/details/custom_ia_identifier)
+
