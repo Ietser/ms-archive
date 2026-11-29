@@ -280,7 +280,7 @@
       }
 
       tbody.innerHTML = filtered.map(item => {
-        const mirror = (item.mirrors && item.mirrors[0]) || {};
+        const mirror = (Array.isArray(item.mirrors) && item.mirrors.length > 0) ? item.mirrors.at(0) : {};
         const downloadUrl = mirror.download_url || mirror.url || "#";
         const detailsUrl = mirror.details_url || (mirror.identifier ? `https://archive.org{mirror.identifier}` : "#");
         const sha256 = item.hashes?.sha256 || "";
