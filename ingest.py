@@ -1,6 +1,5 @@
 import hashlib
 import json
-import os
 import re
 import subprocess
 import sys
@@ -13,7 +12,6 @@ CATALOG_PATH = Path("catalog.json")
 
 
 def compute_hashes(file_path: Path) -> dict:
-    """Calculate SHA-256, SHA-1, and MD5 in a single pass."""
     sha256 = hashlib.sha256()
     sha1 = hashlib.sha1()
     md5 = hashlib.md5()
@@ -32,7 +30,6 @@ def compute_hashes(file_path: Path) -> dict:
 
 
 def extract_metadata_from_filename(filename: str) -> dict:
-    """Auto-detect KB number, architecture, and language from common MS filenames."""
     kb_match = re.search(r"(KB\d{6,8})", filename, re.IGNORECASE)
     arch_match = re.search(r"(x86|x64|amd64|ia64|arm64)", filename, re.IGNORECASE)
     lang_match = re.search(r"\b([a-z]{2}-[a-z]{2})\b", filename, re.IGNORECASE)
@@ -49,15 +46,14 @@ def extract_metadata_from_filename(filename: str) -> dict:
 
 
 def slugify(text: str) -> str:
-    """Create a valid Archive.org item identifier."""
     slug = re.sub(r"[^a-zA-Z0-9._-]+", "-", text.lower()).strip("-")
-    return slug[:95]  # Archive.org identifiers max out at 100 chars
+    return slug[:95]
 
 
 def load_catalog() -> list:
     if CATALOG_PATH.exists():
         return json.loads(CATALOG_PATH.read_text(encoding="utf-8"))
-    return []
+    return list()
 
 
 def save_catalog(entries: list) -> None:
@@ -68,10 +64,10 @@ def save_catalog(entries: list) -> None:
 
 
 def git_commit_and_push(message: str, push: bool = False) -> None:
-    subprocess.run(["git", "add", str(CATALOG_PATH)], check=True)
-    subprocess.run(["git", "commit", "-m", message], check=True)
+    subprocess.run(list(("git", "add", str(CATALOG_PATH))), check=True)
+    subprocess.run(list(("git", "commit", "-m", message)), check=True)
     if push:
-        subprocess.run(["git", "push"], check=True)
+        subprocess.run(list(("git", "push")), check=True)
 
 
 def ingest_file(
@@ -85,23 +81,26 @@ def ingest_file(
     if not file_path.is_file():
         raise FileNotFoundError(f"File not found: {file_path}")
 
-    print(f"[1/4] Hashing {file_path.name}...")
+    print(f"[1/4] Hashing {file_path.name}...", flush=True)
     hashes = compute_hashes(file_path)
     size_bytes = file_path.stat().st_size
     extracted = extract_metadata_from_filename(file_path.name)
 
-    # Check if exact SHA-256 is already in catalog.json
     catalog = load_catalog()
     if any(item["hashes"]["sha256"] == hashes["sha256"] for item in catalog):
-        print(f"Skipping: {file_path.name} (SHA-256 already exists in catalog.json)")
+        print(f"Skipping: {file_path.name} (SHA-256 already exists in catalog.json)", flush=True)
         return
 
     item_id = identifier or slugify(f"ms-{category}-{file_path.stem}")
+    subjects = list(("Microsoft", category, product, extracted["architecture"]))
+    if extracted["kb"]:
+        subjects.append(extracted["kb"])
+
     ia_metadata = {
         "mediatype": "software",
         "title": title,
         "creator": "Microsoft Corporation",
-        "subject": ["Microsoft", category, product, extracted["architecture"]],
+        "subject": subjects,
         "description": (
             f"Product: {product}\n"
             f"Category: {category}\n"
@@ -110,29 +109,34 @@ def ingest_file(
             f"SHA-1: {hashes['sha1']}"
         ),
     }
-    if extracted["kb"]:
-        ia_metadata["subject"].append(extracted["kb"])
 
-    print(f"[2/4] Uploading to Archive.org item '{item_id}'...")
-    # Create a temporary .sha256 sidecar file to upload alongside the binary
+    print(f"[2/4] Uploading to Archive.org item '{item_id}' (please wait)...", flush=True)
     with tempfile.TemporaryDirectory() as tmpdir:
         sidecar_path = Path(tmpdir) / f"{file_path.name}.sha256"
         sidecar_path.write_text(f"{hashes['sha256']} *{file_path.name}\n", encoding="utf-8")
 
         responses = upload(
             identifier=item_id,
-            files=[str(file_path), str(sidecar_path)],
+            files=list((str(file_path), str(sidecar_path))),
             metadata=ia_metadata,
             checksum=True,
-            retries=5,
-            verbose=True,
+            retries=3,
+            verbose=False,
         )
         for r in responses:
             r.raise_for_status()
 
-    print("[3/4] Updating catalog.json...")
-    details_url = f"https://archive.org/details/{item_id}"
-    download_url = f"https://archive.org{item_id}/{file_path.name}"
+    print("[3/4] Updating catalog.json...", flush=True)
+    details_url = "https://archive.org" + "/details/" + item_id
+    download_url = "https://archive.org" + "/download/" + item_id + "/" + file_path.name
+
+    mirror_obj = {
+        "host": "archive.org",
+        "identifier": item_id,
+        "details_url": details_url,
+        "download_url": download_url,
+    }
+
     entry = {
         "id": slugify(f"{item_id}-{file_path.stem}"),
         "category": category,
@@ -145,34 +149,25 @@ def ingest_file(
         "added_utc": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
         "size_bytes": size_bytes,
         "hashes": hashes,
-        "mirrors": [
-            {
-                "host": "archive.org",
-                "identifier": item_id,
-                "details_url": details_url,
-                "download_url": download_url,
-            }
-        ],
+        "mirrors": list((mirror_obj,)),
     }
     catalog.append(entry)
     save_catalog(catalog)
 
-    print("[4/4] Committing metadata to Git...")
-    if (Path(".git")).exists():
+    print("[4/4] Committing metadata to Git...", flush=True)
+    if Path(".git").exists():
         git_commit_and_push(f"Add {file_path.name} ({item_id})", push=git_push)
     else:
-        print("Note: No .git folder found in current directory; skipped Git commit.")
+        print("Note: No .git folder found; skipped Git commit.", flush=True)
 
-    print(f"Done! Live URL: {download_url}")
+    print(f"Done! Download URL: {download_url}", flush=True)
 
 
 if __name__ == "__main__":
     if len(sys.argv) < 5:
         print(
             "Usage:\n"
-            "  python ingest.py <file_path> <category> <product> <title> [custom_ia_identifier] [--push]\n\n"
-            "Example:\n"
-            '  python ingest.py ./windows6.1-KB976932-X64.exe update "Windows 7" "Windows 7 SP1 x64" ms-win7-sp1 --push'
+            "  python ingest.py <file_path> <category> <product> <title> [custom_ia_identifier] [--push]"
         )
         sys.exit(1)
 
@@ -180,10 +175,10 @@ if __name__ == "__main__":
     should_push = "--push" in sys.argv[1:]
 
     ingest_file(
-        file_path=Path(args[0]),
-        category=args[1],
-        product=args[2],
-        title=args[3],
-        identifier=args[4] if len(args) > 4 else None,
+        file_path=Path(args.pop(0)),
+        category=args.pop(0),
+        product=args.pop(0),
+        title=args.pop(0),
+        identifier=args.pop(0) if len(args) > 0 else None,
         git_push=should_push,
     )
