@@ -426,5 +426,92 @@
         "download_url": "https://archive.org/download/ms-archive-dos-034/86-DOS Version 0.34-C - Serial # 221 (ORIGINAL DISK).jpg"
       }
     ]
+  },
+  {
+    "id": "ms-dos-staging-86-dos-1.0-scp-oem-scp-cromemco-4fdc-4-30-1981",
+    "category": "DOS",
+    "product": "86-DOS",
+    "products": [
+      "86-DOS"
+    ],
+    "title": "86-DOS 1.0 (SCP Cromemco 4FDC) ms-archive-dos-100",
+    "filename": "86-DOS 1.0 [SCP OEM] [SCP Cromemco 4FDC] (4-30-1981).txt",
+    "kb": null,
+    "version": null,
+    "architecture": "unknown",
+    "language": "en-US",
+    "added_utc": "2026-11-29T19:25:01Z",
+    "size_bytes": 1015,
+    "hashes": {
+      "sha256": "9f265b0137895288490536504491a96983eac774fe858f0e1f291dd39471b2f6",
+      "sha1": "22a456e8eb63d218ece7640558df6ad3b2575a68",
+      "md5": "90f55beb98b4009d5a854009237cd3dd"
+    },
+    "mirrors": [
+      {
+        "host": "archive.org",
+        "identifier": "ms-dos-staging",
+        "details_url": "https://archive.org/details/ms-dos-staging",
+        "download_url": "https://archive.org/download/ms-dos-staging/86-DOS 1.0 [SCP OEM] [SCP Cromemco 4FDC] (4-30-1981).txt"
+      }
+    ]
+  },
+  {
+    "id": "ms-dos-staging-86dos",
+    "category": "DOS",
+    "product": "86-DOS",
+    "products": [
+      "86-DOS"
+    ],
+    "title": "86-DOS 1.0 (SCP Cromemco 4FDC) ms-archive-dos-100",
+    "filename": "86dos.imd",
+    "kb": null,
+    "version": null,
+    "architecture": "unknown",
+    "language": "en-US",
+    "added_utc": "2026-11-29T19:25:15Z",
+    "size_bytes": 260652,
+    "hashes": {
+      "sha256": "ae07fb9e15e3f1d3bba8970c858bf659e879ea058b19b4be66173556ef06f4a9",
+      "sha1": "1395d105affcb6746ab5e4e880650e4108a3966d",
+      "md5": "193256b964c824058fd662ad1dcd303a"
+    },
+    "mirrors": [
+      {
+        "host": "archive.org",
+        "identifier": "ms-dos-staging",
+        "details_url": "https://archive.org/details/ms-dos-staging",
+        "download_url": "https://archive.org/download/ms-dos-staging/86dos.imd"
+      }
+    ]
+  },
+  {
+    "id": "ms-dos-staging-files",
+    "category": "DOS",
+    "product": "86-DOS",
+    "products": [
+      "86-DOS"
+    ],
+    "title": "86-DOS 1.0 (SCP Cromemco 4FDC) ms-archive-dos-100",
+    "filename": "Files.zip",
+    "kb": null,
+    "version": null,
+    "architecture": "unknown",
+    "language": "en-US",
+    "added_utc": "2026-11-29T19:25:34Z",
+    "size_bytes": 47151,
+    "hashes": {
+      "sha256": "956cbcf13147028faf808831b25565c2922ad61fb094384e12d423cb1659317c",
+      "sha1": "7c01281ffc32891014acad4afb5161a24f7b3448",
+      "md5": "f6dd7bfa6222484bbcb9770e4691467a"
+    },
+    "mirrors": [
+      {
+        "host": "archive.org",
+        "identifier": "ms-dos-staging",
+        "details_url": "https://archive.org/details/ms-dos-staging",
+        "download_url": "https://archive.org/download/ms-dos-staging/Files.zip"
+      }
+    ]
   }
 ]
