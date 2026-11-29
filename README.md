@@ -27,4 +27,4 @@ NOTE: can't contait spaces!
 
 .<.title>, title of the archive.org thing, put in anything you like.
 
-.<.custom_ia_identifier>, url of the archive.org link: (https://archive.org/details/<custom_ia_identifier>)
+.<.custom_ia_identifier>, url of the archive.org link: (https://archive.org/details/custom_ia_identifier)
