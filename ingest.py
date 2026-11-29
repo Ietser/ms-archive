@@ -9,6 +9,7 @@ from pathlib import Path
 from internetarchive import upload
 
 CATALOG_PATH = Path("catalog.json")
+SKIP_EXTENSIONS = set((".py", ".json", ".sha256", ".md", ".gitignore"))
 
 
 def compute_hashes(file_path: Path) -> dict:
@@ -29,9 +30,39 @@ def compute_hashes(file_path: Path) -> dict:
     }
 
 
+def get_windows_file_info(file_path: Path) -> dict:
+    if sys.platform != "win32":
+        return {"description": "", "version": ""}
+
+    safe_path = str(file_path).replace("'", "''")
+    ps_cmd = (
+        f"$v = (Get-Item -LiteralPath '{safe_path}').VersionInfo; "
+        f"@{{ description = $v.FileDescription; "
+        f"version = $v.FileVersion }} | ConvertTo-Json -Compress"
+    )
+    try:
+        res = subprocess.run(
+            list(("powershell", "-NoProfile", "-Command", ps_cmd)),
+            capture_output=True,
+            text=True,
+            timeout=10,
+        )
+        if res.returncode == 0 and res.stdout.strip():
+            data = json.loads(res.stdout.strip())
+            return {
+                "description": (data.get("description") or "").strip(),
+                "version": (data.get("version") or "").strip(),
+            }
+    except Exception:
+        pass
+    return {"description": "", "version": ""}
+
+
 def extract_metadata_from_filename(filename: str) -> dict:
     kb_match = re.search(r"(KB\d{6,8})", filename, re.IGNORECASE)
-    arch_match = re.search(r"(x86|x64|amd64|ia64|arm64)", filename, re.IGNORECASE)
+    arch_match = re.search(
+        r"(x86|x64|amd64|ia64|arm64)", filename, re.IGNORECASE
+    )
     lang_match = re.search(r"\b([a-z]{2}-[a-z]{2})\b", filename, re.IGNORECASE)
 
     arch = arch_match.group(1).lower() if arch_match else "unknown"
@@ -43,6 +74,11 @@ def extract_metadata_from_filename(filename: str) -> dict:
         "architecture": arch,
         "language": lang_match.group(1) if lang_match else "en-US",
     }
+
+
+def parse_products(product_arg: str) -> list:
+    parts = list((p.strip() for p in product_arg.split(",") if p.strip()))
+    return parts if parts else list(("Unknown",))
 
 
 def slugify(text: str) -> str:
@@ -64,56 +100,85 @@ def save_catalog(entries: list) -> None:
 
 
 def git_commit_and_push(message: str, push: bool = False) -> None:
+    if not Path(".git").exists():
+        print("Note: No .git folder found; skipped Git commit.", flush=True)
+        return
     subprocess.run(list(("git", "add", str(CATALOG_PATH))), check=True)
     subprocess.run(list(("git", "commit", "-m", message)), check=True)
     if push:
+        subprocess.run(list(("git", "pull", "--rebase")), check=True)
         subprocess.run(list(("git", "push")), check=True)
 
 
-def ingest_file(
+def build_auto_title(file_path: Path, extracted: dict, win_info: dict) -> str:
+    base = win_info.get("description") or file_path.stem
+    kb = extracted.get("kb")
+    if kb and kb.lower() not in base.lower():
+        base = f"{base} ({kb})"
+    ver = win_info.get("version")
+    if ver:
+        base = f"{base} (v{ver})"
+    return base
+
+
+def process_single_file(
     file_path: Path,
     category: str,
-    product: str,
+    products: list,
     title: str,
-    identifier: str | None = None,
-    git_push: bool = False,
-) -> None:
-    if not file_path.is_file():
-        raise FileNotFoundError(f"File not found: {file_path}")
-
-    print(f"[1/4] Hashing {file_path.name}...", flush=True)
+    item_id: str,
+    catalog: list,
+) -> bool:
+    print(f"\n[1/3] Hashing & inspecting {file_path.name}...", flush=True)
     hashes = compute_hashes(file_path)
+
+    if any(item["hashes"]["sha256"] == hashes["sha256"] for item in catalog):
+        print(f"Skipping: {file_path.name} (already in catalog)", flush=True)
+        return False
+
     size_bytes = file_path.stat().st_size
     extracted = extract_metadata_from_filename(file_path.name)
+    win_info = get_windows_file_info(file_path)
 
-    catalog = load_catalog()
-    if any(item["hashes"]["sha256"] == hashes["sha256"] for item in catalog):
-        print(f"Skipping: {file_path.name} (SHA-256 already exists in catalog.json)", flush=True)
-        return
+    final_title = (
+        build_auto_title(file_path, extracted, win_info)
+        if title.lower() == "auto"
+        else title
+    )
 
-    item_id = identifier or slugify(f"ms-{category}-{file_path.stem}")
-    subjects = list(("Microsoft", category, product, extracted["architecture"]))
+    subjects = list(("Microsoft", category, extracted["architecture"]))
+    subjects.extend(products)
     if extracted["kb"]:
         subjects.append(extracted["kb"])
 
+    products_str = ", ".join(products)
+    desc_lines = list((
+        f"Products: {products_str}",
+        f"Category: {category}",
+        f"Original Filename: {file_path.name}",
+    ))
+    if win_info.get("version"):
+        desc_lines.append(f"File Version: {win_info.get('version')}")
+    desc_lines.append(f"SHA-256: {hashes['sha256']}")
+    desc_lines.append(f"SHA-1: {hashes['sha1']}")
+
     ia_metadata = {
         "mediatype": "software",
-        "title": title,
+        "title": final_title,
         "creator": "Microsoft Corporation",
         "subject": subjects,
-        "description": (
-            f"Product: {product}\n"
-            f"Category: {category}\n"
-            f"Original Filename: {file_path.name}\n"
-            f"SHA-256: {hashes['sha256']}\n"
-            f"SHA-1: {hashes['sha1']}"
-        ),
+        "description": "\n".join(desc_lines),
     }
 
-    print(f"[2/4] Uploading to Archive.org item '{item_id}' (please wait)...", flush=True)
+    print(
+        f"[2/3] Uploading '{final_title}' to Archive.org ({item_id})...",
+        flush=True,
+    )
     with tempfile.TemporaryDirectory() as tmpdir:
         sidecar_path = Path(tmpdir) / f"{file_path.name}.sha256"
-        sidecar_path.write_text(f"{hashes['sha256']} *{file_path.name}\n", encoding="utf-8")
+        sidecar_path.write_text(
+            f"{hashes['sha256']} *{file_path.name}\n", encoding="utf-8"
+        )
 
         responses = upload(
             identifier=item_id,
@@ -121,14 +186,16 @@ def ingest_file(
             metadata=ia_metadata,
             checksum=True,
             retries=3,
-            verbose=False,
+            verbose=True,
         )
         for r in responses:
             r.raise_for_status()
 
-    print("[3/4] Updating catalog.json...", flush=True)
+    print("[3/3] Adding entry to catalog.json...", flush=True)
     details_url = "https://archive.org" + "/details/" + item_id
-    download_url = "https://archive.org" + "/download/" + item_id + "/" + file_path.name
+    download_url = (
+        "https://archive.org" + "/download/" + item_id + "/" + file_path.name
+    )
 
     mirror_obj = {
         "host": "archive.org",
@@ -140,10 +207,12 @@ def ingest_file(
     entry = {
         "id": slugify(f"{item_id}-{file_path.stem}"),
         "category": category,
-        "product": product,
-        "title": title,
+        "product": products_str,
+        "products": products,
+        "title": final_title,
         "filename": file_path.name,
         "kb": extracted["kb"],
+        "version": win_info.get("version") or None,
         "architecture": extracted["architecture"],
         "language": extracted["language"],
         "added_utc": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
@@ -153,31 +222,79 @@ def ingest_file(
     }
     catalog.append(entry)
     save_catalog(catalog)
+    return True
 
-    print("[4/4] Committing metadata to Git...", flush=True)
-    if Path(".git").exists():
-        git_commit_and_push(f"Add {file_path.name} ({item_id})", push=git_push)
+
+def ingest_target(
+    target_path: Path,
+    category: str,
+    product_arg: str,
+    title: str,
+    identifier: str | None = None,
+    git_push: bool = False,
+) -> None:
+    if not target_path.exists():
+        raise FileNotFoundError(f"Path not found: {target_path}")
+
+    products = parse_products(product_arg)
+    catalog = load_catalog()
+    added_count = 0
+
+    if target_path.is_dir():
+        files = sorted(
+            f for f in target_path.iterdir()
+            if f.is_file() and f.suffix.lower() not in SKIP_EXTENSIONS
+        )
+        if not files:
+            print(f"No valid files in folder: {target_path}", flush=True)
+            return
+
+        item_id = identifier or slugify(f"ms-{category}-{target_path.name}")
+        print(
+            f"Batch mode: {len(files)} files -> Archive.org '{item_id}'",
+            flush=True,
+        )
+
+        for idx, f in enumerate(files, start=1):
+            print(f"\n--- File {idx} of {len(files)} ---", flush=True)
+            if process_single_file(
+                f, category, products, title, item_id, catalog
+            ):
+                added_count += 1
+
+        if added_count > 0:
+            git_commit_and_push(
+                f"Batch add {added_count} files ({item_id})", push=git_push
+            )
     else:
-        print("Note: No .git folder found; skipped Git commit.", flush=True)
+        item_id = identifier or slugify(f"ms-{category}-{target_path.stem}")
+        if process_single_file(
+            target_path, category, products, title, item_id, catalog
+        ):
+            added_count = 1
+            git_commit_and_push(
+                f"Add {target_path.name} ({item_id})", push=git_push
+            )
 
-    print(f"Done! Download URL: {download_url}", flush=True)
+    print(f"\nAll done! Added {added_count} item(s).", flush=True)
 
 
 if __name__ == "__main__":
     if len(sys.argv) < 5:
         print(
             "Usage:\n"
-            "  python ingest.py <file_path> <category> <product> <title> [custom_ia_identifier] [--push]"
+            "  python ingest.py <file_or_folder> <category> "
+            '"<product1, product2>" <title_or_auto> [ia_id] [--push]'
         )
         sys.exit(1)
 
     args = [a for a in sys.argv[1:] if a != "--push"]
     should_push = "--push" in sys.argv[1:]
 
-    ingest_file(
-        file_path=Path(args.pop(0)),
+    ingest_target(
+        target_path=Path(args.pop(0)),
         category=args.pop(0),
-        product=args.pop(0),
+        product_arg=args.pop(0),
         title=args.pop(0),
         identifier=args.pop(0) if len(args) > 0 else None,
         git_push=should_push,

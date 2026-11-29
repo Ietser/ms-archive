@@ -110,6 +110,21 @@
       border: 1px solid #1d4ed8;
       text-transform: uppercase;
     }
+    .prod-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.3rem;
+      margin: 0.25rem 0;
+    }
+    .prod-tag {
+      display: inline-block;
+      padding: 0.1rem 0.45rem;
+      border-radius: 4px;
+      font-size: 0.75rem;
+      background: #0f172a;
+      color: var(--accent);
+      border: 1px solid var(--border);
+    }
     .filename {
       font-family: ui-monospace, Consolas, monospace;
       font-size: 0.82rem;
@@ -240,6 +255,16 @@
         .replace(/"/g, "&quot;");
     }
 
+    function getProducts(item) {
+      if (Array.isArray(item.products) && item.products.length > 0) {
+        return item.products;
+      }
+      if (item.product) {
+        return item.product.split(",").map(s => s.trim()).filter(Boolean);
+      }
+      return new Array();
+    }
+
     function copyHash(btn, hash) {
       navigator.clipboard.writeText(hash);
       const original = btn.textContent;
@@ -268,7 +293,7 @@
       );
       populateSelect(
         "productFilter",
-        uniqueSorted(entries.map(e => e.product))
+        uniqueSorted(entries.flatMap(e => getProducts(e)))
       );
       populateSelect(
         "archFilter",
@@ -286,14 +311,15 @@
       const arch = document.getElementById("archFilter").value;
 
       const filtered = allEntries.filter(item => {
+        const itemProds = getProducts(item);
         if (cat && item.category !== cat) return false;
-        if (prod && item.product !== prod) return false;
+        if (prod && !itemProds.includes(prod)) return false;
         if (arch && item.architecture !== arch) return false;
         if (!query) return true;
 
         const haystack = Array.of(
           item.title,
-          item.product,
+          itemProds.join(" "),
           item.filename,
           item.kb,
           item.version,
@@ -309,13 +335,13 @@
         return haystack.includes(query);
       });
 
-   const totalBytes = filtered.reduce(
-     (sum, item) => sum + (item.size_bytes || 0),
-     0
-   );
-   document.getElementById("stats").textContent =
-        `Showing ${filtered.length} of ${allEntries.length} ` +
-        `archived items (${formatBytes(totalBytes)})`;
+      const totalBytes = filtered.reduce(
+        (sum, item) => sum + (item.size_bytes || 0),
+        0
+      );
+      document.getElementById("stats").textContent =
+        "Showing " + filtered.length + " of " + allEntries.length +
+        " archived items (" + formatBytes(totalBytes) + ")";
 
       const tbody = document.getElementById("catalogBody");
       if (filtered.length === 0) {
@@ -327,6 +353,11 @@
 
       tbody.innerHTML = filtered
         .map(item => {
+          const itemProds = getProducts(item);
+          const prodTagsHtml = itemProds
+            .map(p => `<span class="prod-tag">${escapeHtml(p)}</span>`)
+            .join("");
+
           const hasMirror =
             Array.isArray(item.mirrors) && item.mirrors.length > 0;
           const mirror = hasMirror ? item.mirrors.at(0) : {};
@@ -360,10 +391,8 @@
                 <span class="badge">${escapeHtml(item.category)}</span>
               </td>
               <td>
-                <strong>${escapeHtml(item.title)}</strong><br />
-                <span style="color: var(--accent); font-size: 0.85rem;">
-                  ${escapeHtml(item.product)}
-                </span><br />
+                <strong>${escapeHtml(item.title)}</strong>
+                <div class="prod-tags">${prodTagsHtml}</div>
                 <span class="filename">
                   ${escapeHtml(item.filename)}
                 </span>
