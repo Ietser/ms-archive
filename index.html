@@ -309,13 +309,13 @@
         return haystack.includes(query);
       });
 
-      const totalBytes = filtered.reduce(
-        (sum, item) => sum + (item.size_bytes || 0),
-        0
-      );
+   const totalBytes = filtered.reduce(
+     (sum, item) => sum + (item.size_bytes || 0),
+     0
+   );
    document.getElementById("stats").textContent =
-     `Showing ${filtered.length} of ${allEntries.length} ` +
-     `archived items (${formatBytes(totalBytes)})`;
+     "Showing " + filtered.length + " of " + allEntries.length +
+     " archived items (" + formatBytes(totalBytes) + ")";
 
       const tbody = document.getElementById("catalogBody");
       if (filtered.length === 0) {
