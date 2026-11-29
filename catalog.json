@@ -78,5 +78,150 @@
         "download_url": "https://archive.org/download/ms-archive-test-update/balmer.mp4"
       }
     ]
+  },
+  {
+    "id": "ms-archive-dos-011-86-dos-0.11-scp-oem-scp-cromemco-4fdc",
+    "category": "DOS",
+    "product": "86-DOS",
+    "products": [
+      "86-DOS"
+    ],
+    "title": "86-DOS 0.11 (SCP Cromemco 4FDC)",
+    "filename": "86-DOS 0.11 [SCP OEM] [SCP Cromemco 4FDC].txt",
+    "kb": null,
+    "version": null,
+    "architecture": "unknown",
+    "language": "en-US",
+    "added_utc": "2026-11-29T18:50:06Z",
+    "size_bytes": 1438,
+    "hashes": {
+      "sha256": "8a0781bdc0d57db5a9d3a7db37fa3755cf67d68e48a1345411287c6b35dcf5fb",
+      "sha1": "0da735bcb7c7864740a94e86c8be2b1b63080dec",
+      "md5": "a2e975792a761103f3ffe18b2ab67207"
+    },
+    "mirrors": [
+      {
+        "host": "archive.org",
+        "identifier": "ms-archive-dos-011",
+        "details_url": "https://archive.org/details/ms-archive-dos-011",
+        "download_url": "https://archive.org/download/ms-archive-dos-011/86-DOS 0.11 [SCP OEM] [SCP Cromemco 4FDC].txt"
+      }
+    ]
+  },
+  {
+    "id": "ms-archive-dos-011-86-dos-version-0.1-c---serial-11-original-disk---imaging-log",
+    "category": "DOS",
+    "product": "86-DOS",
+    "products": [
+      "86-DOS"
+    ],
+    "title": "86-DOS 0.11 (SCP Cromemco 4FDC)",
+    "filename": "86-DOS Version 0.1-C - Serial #11 (ORIGINAL DISK) - Imaging Log.txt",
+    "kb": null,
+    "version": null,
+    "architecture": "unknown",
+    "language": "en-US",
+    "added_utc": "2026-11-29T18:50:17Z",
+    "size_bytes": 2640,
+    "hashes": {
+      "sha256": "9e3539677417583bc00eb87ba74ff599e6394fc9f96f3dc480a39d02cded9e06",
+      "sha1": "2f3baf058a9a07a43ca8ecf83a357bab7b82cc5d",
+      "md5": "b5ae8c3b2e6a9b2abece78f35a3ca8b0"
+    },
+    "mirrors": [
+      {
+        "host": "archive.org",
+        "identifier": "ms-archive-dos-011",
+        "details_url": "https://archive.org/details/ms-archive-dos-011",
+        "download_url": "https://archive.org/download/ms-archive-dos-011/86-DOS Version 0.1-C - Serial #11 (ORIGINAL DISK) - Imaging Log.txt"
+      }
+    ]
+  },
+  {
+    "id": "ms-archive-dos-011-86-dos-version-0.1-c---serial-11-original-disk",
+    "category": "DOS",
+    "product": "86-DOS",
+    "products": [
+      "86-DOS"
+    ],
+    "title": "86-DOS 0.11 (SCP Cromemco 4FDC)",
+    "filename": "86-DOS Version 0.1-C - Serial #11 (ORIGINAL DISK).dmk",
+    "kb": null,
+    "version": null,
+    "architecture": "unknown",
+    "language": "en-US",
+    "added_utc": "2026-11-29T18:50:34Z",
+    "size_bytes": 411504,
+    "hashes": {
+      "sha256": "23639a007bede4107025ca7fed7781e175a8d0102486613408ce789923fa5496",
+      "sha1": "37907fb860adbc032e83b083ef5d82f9457e68a7",
+      "md5": "2585b9fbdf79596bab5f56082214f6c6"
+    },
+    "mirrors": [
+      {
+        "host": "archive.org",
+        "identifier": "ms-archive-dos-011",
+        "details_url": "https://archive.org/details/ms-archive-dos-011",
+        "download_url": "https://archive.org/download/ms-archive-dos-011/86-DOS Version 0.1-C - Serial #11 (ORIGINAL DISK).dmk"
+      }
+    ]
+  },
+  {
+    "id": "ms-archive-dos-011-86-dos-version-0.1-c---serial-11-original-disk",
+    "category": "DOS",
+    "product": "86-DOS",
+    "products": [
+      "86-DOS"
+    ],
+    "title": "86-DOS 0.11 (SCP Cromemco 4FDC)",
+    "filename": "86-DOS Version 0.1-C - Serial #11 (ORIGINAL DISK).imd",
+    "kb": null,
+    "version": null,
+    "architecture": "unknown",
+    "language": "en-US",
+    "added_utc": "2026-11-29T18:50:46Z",
+    "size_bytes": 32500,
+    "hashes": {
+      "sha256": "76256081776242b1e08af23689332d655ef30993612cc45adba03d7893f19e28",
+      "sha1": "b927af9455df7c543c34a8e0ef39b36bbb9321f2",
+      "md5": "a6dcf95aa0eec58fd7a2d67c88058744"
+    },
+    "mirrors": [
+      {
+        "host": "archive.org",
+        "identifier": "ms-archive-dos-011",
+        "details_url": "https://archive.org/details/ms-archive-dos-011",
+        "download_url": "https://archive.org/download/ms-archive-dos-011/86-DOS Version 0.1-C - Serial #11 (ORIGINAL DISK).imd"
+      }
+    ]
+  },
+  {
+    "id": "ms-archive-dos-011-86-dos-version-0.1-c---serial-11-original-disk",
+    "category": "DOS",
+    "product": "86-DOS",
+    "products": [
+      "86-DOS"
+    ],
+    "title": "86-DOS 0.11 (SCP Cromemco 4FDC)",
+    "filename": "86-DOS Version 0.1-C - Serial #11 (ORIGINAL DISK).img",
+    "kb": null,
+    "version": null,
+    "architecture": "unknown",
+    "language": "en-US",
+    "added_utc": "2026-11-29T18:50:55Z",
+    "size_bytes": 256256,
+    "hashes": {
+      "sha256": "b13687150bffc1a5f587243f77ca28486961a0a81ec6fbefb57a8a5b126c1c7c",
+      "sha1": "3f8673fcf8fd7cf6910644a7695a0ca80251d8a0",
+      "md5": "773e170d5797a0ea726539ef5af3b8a9"
+    },
+    "mirrors": [
+      {
+        "host": "archive.org",
+        "identifier": "ms-archive-dos-011",
+        "details_url": "https://archive.org/details/ms-archive-dos-011",
+        "download_url": "https://archive.org/download/ms-archive-dos-011/86-DOS Version 0.1-C - Serial #11 (ORIGINAL DISK).img"
+      }
+    ]
   }
 ]
