@@ -99,16 +99,15 @@ def save_catalog(entries: list) -> None:
     )
 
 
-def git_commit_and_push(message: str, push: bool = False) -> None:
-    if not Path(".git").exists():
-        print("Note: No .git folder found; skipped Git commit.", flush=True)
-        return
-    subprocess.run(list(("git", "add", str(CATALOG_PATH))), check=True)
-    subprocess.run(list(("git", "commit", "-m", message)), check=True)
-    if push:
-        subprocess.run(list(("git", "pull", "--rebase")), check=True)
-        subprocess.run(list(("git", "push")), check=True)
+def git_commit_and_push(commit_message="Update catalog.json"):  # <-- Keep your ORIGINAL parameters here!
+  subprocess.run(["git", "add", "catalog.json"], check=True)
 
+  status = subprocess.run(["git", "diff", "--cached", "--quiet"])
+  if status.returncode != 0:
+    subprocess.run(["git", "commit", "-m", commit_message], check=True)
+
+  subprocess.run(["git", "pull", "--rebase", "--autostash"], check=True)
+  subprocess.run(["git", "push"], check=True)
 
 def build_auto_title(file_path: Path, extracted: dict, win_info: dict) -> str:
     base = win_info.get("description") or file_path.stem
