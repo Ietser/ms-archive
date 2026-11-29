@@ -1,26 +1,26 @@
 [
   {
-    "id": "ms-archive-test-005-intro-whistler",
-    "category": "test5",
-    "product": "test5",
-    "title": "test5",
-    "filename": "intro-whistler.avi",
+    "id": "ms-archive-006-test",
+    "category": "test6",
+    "product": "test6",
+    "title": "test",
+    "filename": "test.txt",
     "kb": null,
     "architecture": "unknown",
     "language": "en-US",
-    "added_utc": "2026-11-29T11:05:58Z",
-    "size_bytes": 843768,
+    "added_utc": "2026-11-29T13:21:52Z",
+    "size_bytes": 0,
     "hashes": {
-      "sha256": "4b31b3abb353d6bb390bd63b13292069c33122be446eaa5cea1302f486f32e79",
-      "sha1": "3a84e3ee8a6d561a10dfb95940a063d5bc841881",
-      "md5": "47d3eafb2ddb89800291223716ca37b6"
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+      "md5": "d41d8cd98f00b204e9800998ecf8427e"
     },
     "mirrors": [
       {
         "host": "archive.org",
-        "identifier": "ms-archive-test-005",
-        "details_url": "https://archive.org/details/ms-archive-test-005",
-        "download_url": "https://archive.orgms-archive-test-005/intro-whistler.avi"
+        "identifier": "ms-archive-006",
+        "details_url": "https://archive.org/details/ms-archive-006",
+        "download_url": "https://archive.org/download/ms-archive-006/test.txt"
       }
     ]
   }
