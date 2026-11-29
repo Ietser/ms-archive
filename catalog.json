@@ -23,5 +23,30 @@
         "download_url": "https://archive.org/download/ms-archive-test-006b/intro-whistler.avi"
       }
     ]
+  },
+  {
+    "id": "ms-archive-test-final-win7ad",
+    "category": "test-final",
+    "product": "test-final",
+    "title": "test-final",
+    "filename": "win7ad.mp4",
+    "kb": null,
+    "architecture": "unknown",
+    "language": "en-US",
+    "added_utc": "2026-11-29T13:51:50Z",
+    "size_bytes": 3352972,
+    "hashes": {
+      "sha256": "37a75a239a1550d17e1a0740fc807d38b76c70cf0453d75d32a448f40a330f5c",
+      "sha1": "6d888cf3243b45052f1b44fe265d6d474691b126",
+      "md5": "f27696b9d992492a93f16427fcecb81e"
+    },
+    "mirrors": [
+      {
+        "host": "archive.org",
+        "identifier": "ms-archive-test-final",
+        "details_url": "https://archive.org/details/ms-archive-test-final",
+        "download_url": "https://archive.org/download/ms-archive-test-final/win7ad.mp4"
+      }
+    ]
   }
 ]
