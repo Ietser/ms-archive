@@ -92,7 +92,7 @@
     "version": null,
     "architecture": "unknown",
     "language": "en-US",
-    "added_utc": "2026-11-29T18:50:06Z",
+    "added_utc": "2026-11-29T19:02:00Z",
     "size_bytes": 1438,
     "hashes": {
       "sha256": "8a0781bdc0d57db5a9d3a7db37fa3755cf67d68e48a1345411287c6b35dcf5fb",
@@ -121,7 +121,7 @@
     "version": null,
     "architecture": "unknown",
     "language": "en-US",
-    "added_utc": "2026-11-29T18:50:17Z",
+    "added_utc": "2026-11-29T19:02:08Z",
     "size_bytes": 2640,
     "hashes": {
       "sha256": "9e3539677417583bc00eb87ba74ff599e6394fc9f96f3dc480a39d02cded9e06",
@@ -150,7 +150,7 @@
     "version": null,
     "architecture": "unknown",
     "language": "en-US",
-    "added_utc": "2026-11-29T18:50:34Z",
+    "added_utc": "2026-11-29T19:02:27Z",
     "size_bytes": 411504,
     "hashes": {
       "sha256": "23639a007bede4107025ca7fed7781e175a8d0102486613408ce789923fa5496",
@@ -179,7 +179,7 @@
     "version": null,
     "architecture": "unknown",
     "language": "en-US",
-    "added_utc": "2026-11-29T18:50:46Z",
+    "added_utc": "2026-11-29T19:02:42Z",
     "size_bytes": 32500,
     "hashes": {
       "sha256": "76256081776242b1e08af23689332d655ef30993612cc45adba03d7893f19e28",
@@ -208,7 +208,7 @@
     "version": null,
     "architecture": "unknown",
     "language": "en-US",
-    "added_utc": "2026-11-29T18:50:55Z",
+    "added_utc": "2026-11-29T19:02:50Z",
     "size_bytes": 256256,
     "hashes": {
       "sha256": "b13687150bffc1a5f587243f77ca28486961a0a81ec6fbefb57a8a5b126c1c7c",
@@ -221,6 +221,35 @@
         "identifier": "ms-archive-dos-011",
         "details_url": "https://archive.org/details/ms-archive-dos-011",
         "download_url": "https://archive.org/download/ms-archive-dos-011/86-DOS Version 0.1-C - Serial #11 (ORIGINAL DISK).img"
+      }
+    ]
+  },
+  {
+    "id": "ms-archive-dos-011-86-dos-version-0.1-c---serial-11-original-disk",
+    "category": "DOS",
+    "product": "86-DOS",
+    "products": [
+      "86-DOS"
+    ],
+    "title": "86-DOS 0.11 (SCP Cromemco 4FDC)",
+    "filename": "86-DOS Version 0.1-C - Serial #11 (ORIGINAL DISK).jpg",
+    "kb": null,
+    "version": null,
+    "architecture": "unknown",
+    "language": "en-US",
+    "added_utc": "2026-11-29T19:02:57Z",
+    "size_bytes": 142231,
+    "hashes": {
+      "sha256": "c1ac4fbad3c72dcc21e4500a4ae43c7130eb1076156b1f74196df60a1092d39f",
+      "sha1": "569ce80602fb64ea69247ef0bf6ba26647938910",
+      "md5": "ff896be9cd3fe87390c2b6c0cf77b203"
+    },
+    "mirrors": [
+      {
+        "host": "archive.org",
+        "identifier": "ms-archive-dos-011",
+        "details_url": "https://archive.org/details/ms-archive-dos-011",
+        "download_url": "https://archive.org/download/ms-archive-dos-011/86-DOS Version 0.1-C - Serial #11 (ORIGINAL DISK).jpg"
       }
     ]
   }
