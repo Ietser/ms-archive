@@ -314,53 +314,6 @@
      0
    );
    document.getElementById("stats").textContent =
-     "Showing " + filtered.length + " of " + allEntries.length +
-     " archived items (" + formatBytes(totalBytes) + ")";
-
-      const tbody = document.getElementById("catalogBody");
-      if (filtered.length === 0) {
-        tbody.innerHTML =
-          `<tr><td colspan="7" class="empty">` +
-          `No matching items found.</td></tr>`;
-        return;
-      }
-
-      tbody.innerHTML = filtered
-        .map(item => {
-          const hasMirror =
-            Array.isArray(item.mirrors) && item.mirrors.length > 0;
-          const mirror = hasMirror ? item.mirrors.at(0) : {};
-          const downloadUrl =
-            mirror.download_url || mirror.url || "#";
-          const detailsUrl =
-            mirror.details_url ||
-            (mirror.identifier
-              ? "https://archive.org" + "/details/" + mirror.identifier
-              : "#");
-          const sha256 = item.hashes?.sha256 || "";
-          const shortHash = sha256 ? `${sha256.slice(0, 12)}...` : "N/A";
-
-          const kbHtml = item.kb
-            ? `<strong>${escapeHtml(item.kb)}</strong><br />`
-            : "";
-          const verHtml = item.version
-            ? `<span class="version-tag">v${escapeHtml(item.version)}` +
-              `</span><br />`
-            : "";
-          const hashBtnHtml = sha256
-            ? `<button class="hash-btn" ` +
-              `title="${escapeHtml(sha256)}" ` +
-              `onclick="copyHash(this, '${escapeHtml(sha256)}')">` +
-              `${shortHash}</button>`
-            : "—";
-
-          return `
-            <tr>
-              <td>
-                <span class="badge">${escapeHtml(item.category)}</span>
-              </td>
-              <td>
-                <strong>${escapeHtml(item.title)}</strong><br />
         `Showing ${filtered.length} of ${allEntries.length} ` +
         `archived items (${formatBytes(totalBytes)})`;
 
