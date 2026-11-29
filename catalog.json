@@ -1,30 +1,5 @@
 [
   {
-    "id": "ms-archive-006-test",
-    "category": "test6",
-    "product": "test6",
-    "title": "test",
-    "filename": "test.txt",
-    "kb": null,
-    "architecture": "unknown",
-    "language": "en-US",
-    "added_utc": "2026-11-29T13:21:52Z",
-    "size_bytes": 0,
-    "hashes": {
-      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
-      "md5": "d41d8cd98f00b204e9800998ecf8427e"
-    },
-    "mirrors": [
-      {
-        "host": "archive.org",
-        "identifier": "ms-archive-006",
-        "details_url": "https://archive.org/details/ms-archive-006",
-        "download_url": "https://archive.org/download/ms-archive-006/test.txt"
-      }
-    ]
-  },
-  {
     "id": "ms-archive-test-006-intro-whistler",
     "category": "test6",
     "product": "test6",
@@ -33,7 +8,7 @@
     "kb": null,
     "architecture": "unknown",
     "language": "en-US",
-    "added_utc": "2026-11-29T13:30:28Z",
+    "added_utc": "2026-11-29T13:31:27Z",
     "size_bytes": 843768,
     "hashes": {
       "sha256": "4b31b3abb353d6bb390bd63b13292069c33122be446eaa5cea1302f486f32e79",
