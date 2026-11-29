@@ -131,8 +131,8 @@ def ingest_file(
             r.raise_for_status()
 
     print("[3/4] Updating catalog.json...")
-    details_url = f"https://archive.org/details/{item_id}"
-    download_url = f"https://archive.org{item_id}/{file_path.name}"
+    details_url = "https://archive.org" + "/details/" + item_id
+    download_url = "https://archive.org" + "/download/" + item_id + "/" + file_path.name
     entry = {
         "id": slugify(f"{item_id}-{file_path.stem}"),
         "category": category,
