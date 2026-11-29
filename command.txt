@@ -1,0 +1,11 @@
+git remote set-url origin https://github.com/ietser/ms-archive.git
+
+cd C:\ms-archive (NOTE: PUT FILE U WANT TO ARCHIVE IN C:/MS-ARCHIVE)
+
+python ingest.py <filename> <category> <product> <title> <internetarchivelink> --push
+
+for eg:
+
+python ingest.py test.txt <update> <officeXP> <test6> <ms-archive-test-006> --push
+
+
