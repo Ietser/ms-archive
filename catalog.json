@@ -513,5 +513,63 @@
         "download_url": "https://archive.org/download/ms-dos-staging/Files.zip"
       }
     ]
+  },
+  {
+    "id": "ms-dos-ms-archive-.gitignore",
+    "category": "DOS",
+    "product": "86-DOS",
+    "products": [
+      "86-DOS"
+    ],
+    "title": "86-DOS 1.0 (SCP Tarbell)",
+    "filename": ".gitignore",
+    "kb": null,
+    "version": null,
+    "architecture": "unknown",
+    "language": "en-US",
+    "added_utc": "2026-11-30T06:07:30Z",
+    "size_bytes": 76,
+    "hashes": {
+      "sha256": "53565e5ba3112a0958c31a4b1296da0536a37b9585676c89f690bbbf14b7c9be",
+      "sha1": "c25f2b73a900501b339b81a23c3dd4be4a7e0235",
+      "md5": "ab08a508360f7eabbdcc985f075d2254"
+    },
+    "mirrors": [
+      {
+        "host": "archive.org",
+        "identifier": "ms-dos-ms-archive",
+        "details_url": "https://archive.org/details/ms-dos-ms-archive",
+        "download_url": "https://archive.org/download/ms-dos-ms-archive/.gitignore"
+      }
+    ]
+  },
+  {
+    "id": "ms-dos-ms-archive-index",
+    "category": "DOS",
+    "product": "86-DOS",
+    "products": [
+      "86-DOS"
+    ],
+    "title": "86-DOS 1.0 (SCP Tarbell)",
+    "filename": "index.html",
+    "kb": null,
+    "version": null,
+    "architecture": "unknown",
+    "language": "en-US",
+    "added_utc": "2026-11-30T06:07:43Z",
+    "size_bytes": 13445,
+    "hashes": {
+      "sha256": "85da975ef24ca1514eac0d579a39962ad103256e485cd82efbae3329d53221cc",
+      "sha1": "73c5f13ae28b8a1f980356f27c976b9c0f7fcd6c",
+      "md5": "38e8b85e4521133462b0f64a8aa96209"
+    },
+    "mirrors": [
+      {
+        "host": "archive.org",
+        "identifier": "ms-dos-ms-archive",
+        "details_url": "https://archive.org/details/ms-dos-ms-archive",
+        "download_url": "https://archive.org/download/ms-dos-ms-archive/index.html"
+      }
+    ]
   }
 ]
