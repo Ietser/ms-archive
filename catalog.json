@@ -515,60 +515,89 @@
     ]
   },
   {
-    "id": "ms-dos-ms-archive-.gitignore",
+    "id": "ms-archive-dos-100alt-86-dos-1.0-scp-oem-scp-tarbell-4-30-1981",
     "category": "DOS",
     "product": "86-DOS",
     "products": [
       "86-DOS"
     ],
     "title": "86-DOS 1.0 (SCP Tarbell)",
-    "filename": ".gitignore",
+    "filename": "86-DOS 1.0 [SCP OEM] [SCP Tarbell] (4-30-1981).txt",
     "kb": null,
     "version": null,
     "architecture": "unknown",
     "language": "en-US",
-    "added_utc": "2026-11-30T06:07:30Z",
-    "size_bytes": 76,
+    "added_utc": "2026-11-30T06:10:01Z",
+    "size_bytes": 835,
     "hashes": {
-      "sha256": "53565e5ba3112a0958c31a4b1296da0536a37b9585676c89f690bbbf14b7c9be",
-      "sha1": "c25f2b73a900501b339b81a23c3dd4be4a7e0235",
-      "md5": "ab08a508360f7eabbdcc985f075d2254"
+      "sha256": "1c6b8a0f3c9681d0e157aceb830bc891d452f0b0acebf7c4eac0c1bcc92f1778",
+      "sha1": "9ec7dbdbe543175c2e2176e0b88a69a829f15dbd",
+      "md5": "19770e640a74bf9cb5e09d229d19e826"
     },
     "mirrors": [
       {
         "host": "archive.org",
-        "identifier": "ms-dos-ms-archive",
-        "details_url": "https://archive.org/details/ms-dos-ms-archive",
-        "download_url": "https://archive.org/download/ms-dos-ms-archive/.gitignore"
+        "identifier": "ms-archive-dos-100alt",
+        "details_url": "https://archive.org/details/ms-archive-dos-100alt",
+        "download_url": "https://archive.org/download/ms-archive-dos-100alt/86-DOS 1.0 [SCP OEM] [SCP Tarbell] (4-30-1981).txt"
       }
     ]
   },
   {
-    "id": "ms-dos-ms-archive-index",
+    "id": "ms-archive-dos-100alt-86dos10t",
     "category": "DOS",
     "product": "86-DOS",
     "products": [
       "86-DOS"
     ],
     "title": "86-DOS 1.0 (SCP Tarbell)",
-    "filename": "index.html",
+    "filename": "86dos10t.imd",
     "kb": null,
     "version": null,
     "architecture": "unknown",
     "language": "en-US",
-    "added_utc": "2026-11-30T06:07:43Z",
-    "size_bytes": 13445,
+    "added_utc": "2026-11-30T06:10:17Z",
+    "size_bytes": 108643,
     "hashes": {
-      "sha256": "85da975ef24ca1514eac0d579a39962ad103256e485cd82efbae3329d53221cc",
-      "sha1": "73c5f13ae28b8a1f980356f27c976b9c0f7fcd6c",
-      "md5": "38e8b85e4521133462b0f64a8aa96209"
+      "sha256": "7610d75995c18aca8a49e344e374cda1d7e8cd546bbee3edcf1728e342e148cb",
+      "sha1": "7f4c112fd538be013a359d467d001adf68e09b7c",
+      "md5": "8a8e3d83b4be4a791bef9f47042df131"
     },
     "mirrors": [
       {
         "host": "archive.org",
-        "identifier": "ms-dos-ms-archive",
-        "details_url": "https://archive.org/details/ms-dos-ms-archive",
-        "download_url": "https://archive.org/download/ms-dos-ms-archive/index.html"
+        "identifier": "ms-archive-dos-100alt",
+        "details_url": "https://archive.org/details/ms-archive-dos-100alt",
+        "download_url": "https://archive.org/download/ms-archive-dos-100alt/86dos10t.imd"
+      }
+    ]
+  },
+  {
+    "id": "ms-archive-dos-100alt-files",
+    "category": "DOS",
+    "product": "86-DOS",
+    "products": [
+      "86-DOS"
+    ],
+    "title": "86-DOS 1.0 (SCP Tarbell)",
+    "filename": "files.zip",
+    "kb": null,
+    "version": null,
+    "architecture": "unknown",
+    "language": "en-US",
+    "added_utc": "2026-11-30T06:10:28Z",
+    "size_bytes": 45557,
+    "hashes": {
+      "sha256": "023540fbb48a650628253e3e24fd3195f55b0960af9ba6a98582f352f45985e3",
+      "sha1": "696ad3d7e6ab55a4498370b1702dcbb9dfa3cd44",
+      "md5": "f76341fef7fb34464ede5a42e96c8103"
+    },
+    "mirrors": [
+      {
+        "host": "archive.org",
+        "identifier": "ms-archive-dos-100alt",
+        "details_url": "https://archive.org/details/ms-archive-dos-100alt",
+        "download_url": "https://archive.org/download/ms-archive-dos-100alt/files.zip"
       }
     ]
   }
