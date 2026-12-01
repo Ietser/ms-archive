@@ -12,7 +12,7 @@
 
 4.  in git CMD, cd to C:\ms-archive
 
-5.  run the command: python ingest.py .<.file_path> .<.category> .<.product> .<.title> .<.custom_ia_identifier> --push
+5.  run the command: python ingest.py .<.file_path> .<.category> .<.product> .<.title> .<.custom_ia_identifier> --notes .<.notes> --arch .<.arch> --lang .<.lang> --ver .<.ver> --push
 
 6.  voila, it worked!
 
@@ -28,4 +28,14 @@
 .<.title>, title of the archive.org thing, put in anything you like.
 
 .<.custom_ia_identifier>, url of the archive.org link: (https://archive.org/details/custom_ia_identifier)
+
+.<. notes>, put in anything you'd like (for the notes system)
+
+.<.arch>, overrides the architecture tag, put in x86, x64, amd64, arm64, ia64  or multi
+
+.<.lang>, overrides the language tag, put in en_US fr_fr Ja_ja etc..
+
+.<.ver>, overrides the version tag, put in anything you'd like
+
+PLEASE NOTE THAT THE NOTES, ARCH, LANG AND VER TAGS CAN BE SKIPPED!
 
