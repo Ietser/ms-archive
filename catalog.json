@@ -1,113 +1,129 @@
 [
   {
-    "id": "ms-archive-test-update-1",
-    "category": "test",
-    "product": "test update1",
+    "id": "msarchive-dos-011",
+    "category": "DOS",
+    "product": "86-DOS",
     "products": [
-      "test update1"
+      "86-DOS"
     ],
-    "title": "test update1",
-    "filename": "5 files",
+    "title": "86-DOS 0.11 (SCP Cromemco 4FDC)",
+    "filename": "6 files",
     "kb": null,
-    "version": "update1",
+    "version": "0.11",
     "architecture": "x86",
     "language": "en_US",
-    "notes": "this is a test of the features of update 1",
-    "added_utc": "2026-12-01T06:19:49Z",
-    "size_bytes": 1032673,
+    "notes": "compiled: 1980-08-XX",
+    "added_utc": "2026-12-01T18:29:20Z",
+    "size_bytes": 846569,
     "hashes": {
-      "sha256": "89bfdafd29e322be92cfee851cdd3326fb80776a754deb8cb97b0d3a8d6a929a",
-      "sha1": "a25990e18fb2ddf01a8267667ef83e079a97d3ac",
-      "md5": "3d3b82b80a18fbb30b233b0acb33b0fe"
+      "sha256": "8a0781bdc0d57db5a9d3a7db37fa3755cf67d68e48a1345411287c6b35dcf5fb",
+      "sha1": "0da735bcb7c7864740a94e86c8be2b1b63080dec",
+      "md5": "a2e975792a761103f3ffe18b2ab67207"
     },
     "files": [
       {
-        "filename": "screenshot-01KXNH2X4F337PVKBK111FDNTR.png",
-        "title": "test update1",
+        "filename": "86-DOS 0.11 [SCP OEM] [SCP Cromemco 4FDC].txt",
+        "title": "86-DOS 0.11 (SCP Cromemco 4FDC)",
         "kb": null,
-        "version": "update1",
+        "version": "0.11",
         "architecture": "x86",
         "language": "en_US",
-        "notes": "this is a test of the features of update 1",
-        "size_bytes": 436656,
+        "notes": "compiled: 1980-08-XX",
+        "size_bytes": 1438,
         "hashes": {
-          "sha256": "89bfdafd29e322be92cfee851cdd3326fb80776a754deb8cb97b0d3a8d6a929a",
-          "sha1": "a25990e18fb2ddf01a8267667ef83e079a97d3ac",
-          "md5": "3d3b82b80a18fbb30b233b0acb33b0fe"
+          "sha256": "8a0781bdc0d57db5a9d3a7db37fa3755cf67d68e48a1345411287c6b35dcf5fb",
+          "sha1": "0da735bcb7c7864740a94e86c8be2b1b63080dec",
+          "md5": "a2e975792a761103f3ffe18b2ab67207"
         },
-        "download_url": "https://archive.org/download/ms-archive-test-update-1/screenshot-01KXNH2X4F337PVKBK111FDNTR.png"
+        "download_url": "https://archive.org/download/msarchive-dos-011/86-DOS 0.11 [SCP OEM] [SCP Cromemco 4FDC].txt"
       },
       {
-        "filename": "screenshot-01KXNH3A9PMHAQGMZBEFY9YY8M.png",
-        "title": "test update1",
+        "filename": "86-DOS Version 0.1-C - Serial #11 (ORIGINAL DISK) - Imaging Log.txt",
+        "title": "86-DOS 0.11 (SCP Cromemco 4FDC)",
         "kb": null,
-        "version": "update1",
+        "version": "0.11",
         "architecture": "x86",
         "language": "en_US",
-        "notes": "this is a test of the features of update 1",
-        "size_bytes": 293549,
+        "notes": "compiled: 1980-08-XX",
+        "size_bytes": 2640,
         "hashes": {
-          "sha256": "eb194807d6bc8f8fc15248be6ef1eec63f39c463918ba55f22951fee2260715c",
-          "sha1": "15715bbb4abde556ce676fa0f620258acb4ddabe",
-          "md5": "caddd5d8a0d7724a9cc2cd042378ff49"
+          "sha256": "9e3539677417583bc00eb87ba74ff599e6394fc9f96f3dc480a39d02cded9e06",
+          "sha1": "2f3baf058a9a07a43ca8ecf83a357bab7b82cc5d",
+          "md5": "b5ae8c3b2e6a9b2abece78f35a3ca8b0"
         },
-        "download_url": "https://archive.org/download/ms-archive-test-update-1/screenshot-01KXNH3A9PMHAQGMZBEFY9YY8M.png"
+        "download_url": "https://archive.org/download/msarchive-dos-011/86-DOS Version 0.1-C - Serial #11 (ORIGINAL DISK) - Imaging Log.txt"
       },
       {
-        "filename": "screenshot-01KXNH40Y01VVKFYTK4VHKMJTS.png",
-        "title": "test update1",
+        "filename": "86-DOS Version 0.1-C - Serial #11 (ORIGINAL DISK).dmk",
+        "title": "86-DOS 0.11 (SCP Cromemco 4FDC)",
         "kb": null,
-        "version": "update1",
+        "version": "0.11",
         "architecture": "x86",
         "language": "en_US",
-        "notes": "this is a test of the features of update 1",
-        "size_bytes": 121085,
+        "notes": "compiled: 1980-08-XX",
+        "size_bytes": 411504,
         "hashes": {
-          "sha256": "c127c02a33a536e3c7b9a0d9a99d133507911c19cf58527eb2c7a0981ce8c4ae",
-          "sha1": "a1ba4c4707de3ac6849f22196526507790384049",
-          "md5": "b1bc9221db7ce812284b32fc5f173e8f"
+          "sha256": "23639a007bede4107025ca7fed7781e175a8d0102486613408ce789923fa5496",
+          "sha1": "37907fb860adbc032e83b083ef5d82f9457e68a7",
+          "md5": "2585b9fbdf79596bab5f56082214f6c6"
         },
-        "download_url": "https://archive.org/download/ms-archive-test-update-1/screenshot-01KXNH40Y01VVKFYTK4VHKMJTS.png"
+        "download_url": "https://archive.org/download/msarchive-dos-011/86-DOS Version 0.1-C - Serial #11 (ORIGINAL DISK).dmk"
       },
       {
-        "filename": "screenshot-01KXNH4RQ9YG10YNRWSG8HTDF9.png",
-        "title": "test update1",
+        "filename": "86-DOS Version 0.1-C - Serial #11 (ORIGINAL DISK).imd",
+        "title": "86-DOS 0.11 (SCP Cromemco 4FDC)",
         "kb": null,
-        "version": "update1",
+        "version": "0.11",
         "architecture": "x86",
         "language": "en_US",
-        "notes": "this is a test of the features of update 1",
-        "size_bytes": 89028,
+        "notes": "compiled: 1980-08-XX",
+        "size_bytes": 32500,
         "hashes": {
-          "sha256": "e2ade9e0416e442c85feb6cce919016bd1559cc1f367021a1e87325f919b00f7",
-          "sha1": "36fd618c0b80926ebab1eb349f9a5cae977eb7c2",
-          "md5": "0a8024f1b1bf177257908460d59ef919"
+          "sha256": "76256081776242b1e08af23689332d655ef30993612cc45adba03d7893f19e28",
+          "sha1": "b927af9455df7c543c34a8e0ef39b36bbb9321f2",
+          "md5": "a6dcf95aa0eec58fd7a2d67c88058744"
         },
-        "download_url": "https://archive.org/download/ms-archive-test-update-1/screenshot-01KXNH4RQ9YG10YNRWSG8HTDF9.png"
+        "download_url": "https://archive.org/download/msarchive-dos-011/86-DOS Version 0.1-C - Serial #11 (ORIGINAL DISK).imd"
       },
       {
-        "filename": "screenshot-01KXNH57ZXCERZ71M9FAE8ZR51.png",
-        "title": "test update1",
+        "filename": "86-DOS Version 0.1-C - Serial #11 (ORIGINAL DISK).img",
+        "title": "86-DOS 0.11 (SCP Cromemco 4FDC)",
         "kb": null,
-        "version": "update1",
+        "version": "0.11",
         "architecture": "x86",
         "language": "en_US",
-        "notes": "this is a test of the features of update 1",
-        "size_bytes": 92355,
+        "notes": "compiled: 1980-08-XX",
+        "size_bytes": 256256,
         "hashes": {
-          "sha256": "61e38a0cedef4c3dce8206e792ecd5e8310f02f910fa45fb592cbb0ec5623564",
-          "sha1": "aae2554f4c7e74806e3b99ed17155db3b17bfc92",
-          "md5": "e2cec7b5145acfd43bc033100b7efb9d"
+          "sha256": "b13687150bffc1a5f587243f77ca28486961a0a81ec6fbefb57a8a5b126c1c7c",
+          "sha1": "3f8673fcf8fd7cf6910644a7695a0ca80251d8a0",
+          "md5": "773e170d5797a0ea726539ef5af3b8a9"
         },
-        "download_url": "https://archive.org/download/ms-archive-test-update-1/screenshot-01KXNH57ZXCERZ71M9FAE8ZR51.png"
+        "download_url": "https://archive.org/download/msarchive-dos-011/86-DOS Version 0.1-C - Serial #11 (ORIGINAL DISK).img"
+      },
+      {
+        "filename": "86-DOS Version 0.1-C - Serial #11 (ORIGINAL DISK).jpg",
+        "title": "86-DOS 0.11 (SCP Cromemco 4FDC)",
+        "kb": null,
+        "version": "0.11",
+        "architecture": "x86",
+        "language": "en_US",
+        "notes": "compiled: 1980-08-XX",
+        "size_bytes": 142231,
+        "hashes": {
+          "sha256": "c1ac4fbad3c72dcc21e4500a4ae43c7130eb1076156b1f74196df60a1092d39f",
+          "sha1": "569ce80602fb64ea69247ef0bf6ba26647938910",
+          "md5": "ff896be9cd3fe87390c2b6c0cf77b203"
+        },
+        "download_url": "https://archive.org/download/msarchive-dos-011/86-DOS Version 0.1-C - Serial #11 (ORIGINAL DISK).jpg"
       }
     ],
     "mirrors": [
       {
         "host": "archive.org",
-        "identifier": "ms-archive-test-update-1",
-        "details_url": "https://archive.org/details/ms-archive-test-update-1",
-        "download_url": "https://archive.org/details/ms-archive-test-update-1"
+        "identifier": "msarchive-dos-011",
+        "details_url": "https://archive.org/details/msarchive-dos-011",
+        "download_url": "https://archive.org/details/msarchive-dos-011"
       }
     ]
   }
