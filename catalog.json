@@ -126,5 +126,149 @@
         "download_url": "https://archive.org/details/msarchive-dos-011"
       }
     ]
+  },
+  {
+    "id": "msarchive-dos-034",
+    "category": "DOS",
+    "product": "86-DOS",
+    "products": [
+      "86-DOS"
+    ],
+    "title": "86-DOS 0.34 (SCP Cromemco 4FDC)",
+    "filename": "7 files",
+    "kb": null,
+    "version": "0.34",
+    "architecture": "x86",
+    "language": "en_US",
+    "notes": "compiled: 1980-12-29",
+    "added_utc": "2026-12-01T18:58:54Z",
+    "size_bytes": 1156569,
+    "hashes": {
+      "sha256": "de1d16f0ea2447ff8a23862ea48e9dc8ecbb2ba4b7ce7fe75511b8980c19e389",
+      "sha1": "0ff467d4af769198c2c463240c1f8abcb12a3b63",
+      "md5": "e862972ea374a841c62b7dcd093dc3c3"
+    },
+    "files": [
+      {
+        "filename": "86-DOS 0.34 [SCP OEM] [SCP Cromemco 4FDC].txt",
+        "title": "86-DOS 0.34 (SCP Cromemco 4FDC)",
+        "kb": null,
+        "version": "0.34",
+        "architecture": "x86",
+        "language": "en_US",
+        "notes": "compiled: 1980-12-29",
+        "size_bytes": 1439,
+        "hashes": {
+          "sha256": "de1d16f0ea2447ff8a23862ea48e9dc8ecbb2ba4b7ce7fe75511b8980c19e389",
+          "sha1": "0ff467d4af769198c2c463240c1f8abcb12a3b63",
+          "md5": "e862972ea374a841c62b7dcd093dc3c3"
+        },
+        "download_url": "https://archive.org/download/msarchive-dos-034/86-DOS 0.34 [SCP OEM] [SCP Cromemco 4FDC].txt"
+      },
+      {
+        "filename": "86-DOS Version 0.34-C - Serial # 221 (ORIGINAL DISK) - Imaging Log.txt",
+        "title": "86-DOS 0.34 (SCP Cromemco 4FDC)",
+        "kb": null,
+        "version": "0.34",
+        "architecture": "x86",
+        "language": "en_US",
+        "notes": "compiled: 1980-12-29",
+        "size_bytes": 2640,
+        "hashes": {
+          "sha256": "7b3804d973a570761b2adb8e0e8c006fe7ac9d950b54f305da1ad768355f32ea",
+          "sha1": "216a510be982d7b8b461f937bc15ce5e58e5e154",
+          "md5": "282b6c7400e57d2edaaac94c16071c1d"
+        },
+        "download_url": "https://archive.org/download/msarchive-dos-034/86-DOS Version 0.34-C - Serial # 221 (ORIGINAL DISK) - Imaging Log.txt"
+      },
+      {
+        "filename": "86-DOS Version 0.34-C - Serial # 221 (ORIGINAL DISK).dmk",
+        "title": "86-DOS 0.34 (SCP Cromemco 4FDC)",
+        "kb": null,
+        "version": "0.34",
+        "architecture": "x86",
+        "language": "en_US",
+        "notes": "compiled: 1980-12-29",
+        "size_bytes": 411504,
+        "hashes": {
+          "sha256": "e755f672a3acf36a320a66b038f77995959518f9c1a0eaa7b4a942b5c40b3103",
+          "sha1": "e5d7f442d322c8328b2d48f19c1a16f911b44bef",
+          "md5": "1f90a646cfc7b2d8325d0a53f99aae22"
+        },
+        "download_url": "https://archive.org/download/msarchive-dos-034/86-DOS Version 0.34-C - Serial # 221 (ORIGINAL DISK).dmk"
+      },
+      {
+        "filename": "86-DOS Version 0.34-C - Serial # 221 (ORIGINAL DISK).imd",
+        "title": "86-DOS 0.34 (SCP Cromemco 4FDC)",
+        "kb": null,
+        "version": "0.34",
+        "architecture": "x86",
+        "language": "en_US",
+        "notes": "compiled: 1980-12-29",
+        "size_bytes": 89904,
+        "hashes": {
+          "sha256": "7c15bbdecede632b8e88e561a44c7dba330d563a7b65e759de1c1d5898a8fab7",
+          "sha1": "4d2c2f4a9227faa8fd0e36a6c2bd9d755fa9f6e7",
+          "md5": "a277ac6b42c43f0dcf114f425f17e80d"
+        },
+        "download_url": "https://archive.org/download/msarchive-dos-034/86-DOS Version 0.34-C - Serial # 221 (ORIGINAL DISK).imd"
+      },
+      {
+        "filename": "86-DOS Version 0.34-C - Serial # 221 (ORIGINAL DISK).img",
+        "title": "86-DOS 0.34 (SCP Cromemco 4FDC)",
+        "kb": null,
+        "version": "0.34",
+        "architecture": "x86",
+        "language": "en_US",
+        "notes": "compiled: 1980-12-29",
+        "size_bytes": 256256,
+        "hashes": {
+          "sha256": "7f78ca22ae67da7a1f32e0ce3c3f19d5f64c42377662513cc01b3dd233466c2b",
+          "sha1": "1d05bf3ab22b19f2bbf8c894225a12ce0177d3be",
+          "md5": "62b14630a97921c307b8b59281e3344f"
+        },
+        "download_url": "https://archive.org/download/msarchive-dos-034/86-DOS Version 0.34-C - Serial # 221 (ORIGINAL DISK).img"
+      },
+      {
+        "filename": "86-DOS Version 0.34-C - Serial # 221 (ORIGINAL DISK).jpg",
+        "title": "86-DOS 0.34 (SCP Cromemco 4FDC)",
+        "kb": null,
+        "version": "0.34",
+        "architecture": "x86",
+        "language": "en_US",
+        "notes": "compiled: 1980-12-29",
+        "size_bytes": 242278,
+        "hashes": {
+          "sha256": "7c566f9ca736a36dee520a955d8eb27793ba601aab6866ad1510c1addfb26a31",
+          "sha1": "e39626f87b2bce63ccbd013bea1f18a970483a30",
+          "md5": "a3b79f93a75048332856698c6011fc3d"
+        },
+        "download_url": "https://archive.org/download/msarchive-dos-034/86-DOS Version 0.34-C - Serial # 221 (ORIGINAL DISK).jpg"
+      },
+      {
+        "filename": "86-DOS_0.34_2.jpg",
+        "title": "86-DOS 0.34 (SCP Cromemco 4FDC)",
+        "kb": null,
+        "version": "0.34",
+        "architecture": "x86",
+        "language": "en_US",
+        "notes": "compiled: 1980-12-29",
+        "size_bytes": 152548,
+        "hashes": {
+          "sha256": "7303a21647ca7333beea92f6d5418d28a929bb7d49f2be972d1a1fe246b4b632",
+          "sha1": "1a3b3f622abaa5cb65c82f323d4346c0c7c15008",
+          "md5": "61cd94beaa08b4302eb3401da52eaf7b"
+        },
+        "download_url": "https://archive.org/download/msarchive-dos-034/86-DOS_0.34_2.jpg"
+      }
+    ],
+    "mirrors": [
+      {
+        "host": "archive.org",
+        "identifier": "msarchive-dos-034",
+        "details_url": "https://archive.org/details/msarchive-dos-034",
+        "download_url": "https://archive.org/details/msarchive-dos-034"
+      }
+    ]
   }
 ]
