@@ -126,10 +126,69 @@
       border: 1px solid var(--border);
     }
     .filename {
+      display: block;
       font-family: ui-monospace, Consolas, monospace;
       font-size: 0.82rem;
       color: var(--muted);
       word-break: break-all;
+    }
+    .item-notes {
+      margin-top: 0.35rem;
+      padding: 0.3rem 0.55rem;
+      background: rgba(15, 23, 42, 0.7);
+      border-left: 2px solid var(--accent);
+      border-radius: 0 4px 4px 0;
+      font-size: 0.82rem;
+      color: #cbd5e1;
+      white-space: pre-wrap;
+    }
+    .files-details {
+      margin-top: 0.45rem;
+      background: rgba(15, 23, 42, 0.65);
+      border: 1px solid var(--border);
+      border-radius: 5px;
+      padding: 0.35rem 0.6rem;
+    }
+    .files-details summary {
+      cursor: pointer;
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: var(--accent);
+      user-select: none;
+    }
+    .files-list {
+      list-style: none;
+      margin: 0.5rem 0 0.2rem 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 0.45rem;
+    }
+    .file-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.5rem;
+      padding-top: 0.4rem;
+      border-top: 1px solid rgba(51, 65, 85, 0.6);
+      font-size: 0.8rem;
+    }
+    .file-row-info {
+      display: flex;
+      flex-direction: column;
+      gap: 0.15rem;
+      min-width: 0;
+    }
+    .file-row-meta {
+      color: var(--muted);
+      font-size: 0.75rem;
+    }
+    .file-row-actions {
+      display: flex;
+      align-items: center;
+      gap: 0.35rem;
+      flex-shrink: 0;
     }
     .version-tag {
       font-family: ui-monospace, Consolas, monospace;
@@ -163,6 +222,10 @@
       font-weight: 600;
       text-decoration: none;
       white-space: nowrap;
+    }
+    .btn-sm {
+      padding: 0.2rem 0.45rem;
+      font-size: 0.75rem;
     }
     .btn-primary {
       background: var(--accent);
@@ -199,7 +262,7 @@
       <input
         type="text"
         id="searchInput"
-        placeholder="Search title, filename, KB, version, SHA-256..."
+        placeholder="Search title, filename, KB, version, notes, SHA-256..."
       />
       <select id="categoryFilter">
         <option value="">All Categories</option>
@@ -265,6 +328,42 @@
       return new Array();
     }
 
+    function getItemFiles(item) {
+      if (Array.isArray(item.files) && item.files.length > 0) {
+        return item.files;
+      }
+      const mirror =
+        Array.isArray(item.mirrors) && item.mirrors.length > 0
+          ? item.mirrors.at(0)
+          : {};
+      return [
+        {
+          filename: item.filename || "",
+          title: item.title || "",
+          kb: item.kb || null,
+          version: item.version || null,
+          architecture: item.architecture || "",
+          language: item.language || "",
+          notes: item.notes || null,
+          size_bytes: item.size_bytes || 0,
+          hashes: item.hashes || {},
+          download_url: mirror.download_url || mirror.url || "#"
+        }
+      ];
+    }
+
+    function getItemArchs(item) {
+      const files = getItemFiles(item);
+      const fromFiles = files
+        .map(f => f.architecture)
+        .filter(Boolean);
+      if (fromFiles.length > 0) return fromFiles;
+      if (item.architecture) {
+        return item.architecture.split(",").map(s => s.trim()).filter(Boolean);
+      }
+      return [];
+    }
+
     function copyHash(btn, hash) {
       navigator.clipboard.writeText(hash);
       const original = btn.textContent;
@@ -297,7 +396,7 @@
       );
       populateSelect(
         "archFilter",
-        uniqueSorted(entries.map(e => e.architecture))
+        uniqueSorted(entries.flatMap(e => getItemArchs(e)))
       );
     }
 
@@ -312,22 +411,40 @@
 
       const filtered = allEntries.filter(item => {
         const itemProds = getProducts(item);
+        const itemArchs = getItemArchs(item);
+        const itemFiles = getItemFiles(item);
+
         if (cat && item.category !== cat) return false;
         if (prod && !itemProds.includes(prod)) return false;
-        if (arch && item.architecture !== arch) return false;
+        if (arch && !itemArchs.includes(arch)) return false;
         if (!query) return true;
 
-        const haystack = Array.of(
+        const fileTokens = itemFiles.flatMap(f => [
+          f.filename,
+          f.title,
+          f.kb,
+          f.version,
+          f.architecture,
+          f.language,
+          f.notes,
+          f.hashes?.sha256,
+          f.hashes?.sha1,
+          f.hashes?.md5
+        ]);
+
+        const haystack = [
           item.title,
           itemProds.join(" "),
           item.filename,
+          item.notes,
           item.kb,
           item.version,
           item.language,
           item.hashes?.sha256,
           item.hashes?.sha1,
-          item.hashes?.md5
-        )
+          item.hashes?.md5,
+          ...fileTokens
+        ]
           .filter(Boolean)
           .join(" ")
           .toLowerCase();
@@ -339,9 +456,13 @@
         (sum, item) => sum + (item.size_bytes || 0),
         0
       );
+      const totalFiles = filtered.reduce(
+        (sum, item) => sum + getItemFiles(item).length,
+        0
+      );
       document.getElementById("stats").textContent =
         "Showing " + filtered.length + " of " + allEntries.length +
-        " archived items (" + formatBytes(totalBytes) + ")";
+        " archive entries (" + totalFiles + " files, " + formatBytes(totalBytes) + ")";
 
       const tbody = document.getElementById("catalogBody");
       if (filtered.length === 0) {
@@ -354,6 +475,9 @@
       tbody.innerHTML = filtered
         .map(item => {
           const itemProds = getProducts(item);
+          const itemFiles = getItemFiles(item);
+          const isMultiFile = itemFiles.length > 1;
+
           const prodTagsHtml = itemProds
             .map(p => `<span class="prod-tag">${escapeHtml(p)}</span>`)
             .join("");
@@ -361,15 +485,81 @@
           const hasMirror =
             Array.isArray(item.mirrors) && item.mirrors.length > 0;
           const mirror = hasMirror ? item.mirrors.at(0) : {};
-          const downloadUrl =
-            mirror.download_url || mirror.url || "#";
           const detailsUrl =
             mirror.details_url ||
             (mirror.identifier
-              ? "https://archive.org" + "/details/" + mirror.identifier
+              ? "https://archive.org/details/" + mirror.identifier
               : "#");
+          const downloadUrl =
+            mirror.download_url ||
+            mirror.url ||
+            (isMultiFile ? detailsUrl : itemFiles[0]?.download_url || "#");
+
+          const notesHtml = item.notes
+            ? `<div class="item-notes">${escapeHtml(item.notes)}</div>`
+            : "";
+
+          let filesHtml = "";
+          if (isMultiFile) {
+            const rowsHtml = itemFiles
+              .map(f => {
+                const fSha = f.hashes?.sha256 || "";
+                const fShort = fSha ? `${fSha.slice(0, 10)}...` : "N/A";
+                const metaParts = [
+                  f.kb,
+                  f.version ? `v${f.version}` : "",
+                  f.architecture,
+                  f.language,
+                  formatBytes(f.size_bytes)
+                ].filter(Boolean);
+
+                const fHashBtn = fSha
+                  ? `<button class="hash-btn" title="${escapeHtml(fSha)}" ` +
+                    `onclick="copyHash(this, '${escapeHtml(fSha)}')">` +
+                    `${fShort}</button>`
+                  : "";
+
+                return `
+                  <li class="file-row">
+                    <div class="file-row-info">
+                      <span class="filename">${escapeHtml(f.filename)}</span>
+                      <span class="file-row-meta">${escapeHtml(metaParts.join(" · "))}</span>
+                    </div>
+                    <div class="file-row-actions">
+                      ${fHashBtn}
+                      <a class="btn btn-primary btn-sm"
+                         href="${escapeHtml(f.download_url || "#")}"
+                         target="_blank" rel="noopener">Download</a>
+                    </div>
+                  </li>
+                `;
+              })
+              .join("");
+
+            filesHtml = `
+              <details class="files-details">
+                <summary>Files (${itemFiles.length})</summary>
+                <ul class="files-list">${rowsHtml}</ul>
+              </details>
+            `;
+          } else {
+            filesHtml = `
+              <span class="filename">
+                ${escapeHtml(itemFiles[0]?.filename || item.filename)}
+              </span>
+            `;
+          }
+
           const sha256 = item.hashes?.sha256 || "";
           const shortHash = sha256 ? `${sha256.slice(0, 12)}...` : "N/A";
+          const hashCellHtml = isMultiFile
+            ? `<span style="color: var(--muted); font-size: 0.8rem;">${itemFiles.length} hashes</span>`
+            : (sha256
+              ? `<button class="hash-btn" ` +
+                `title="${escapeHtml(sha256)}" ` +
+                `onclick="copyHash(this, '${escapeHtml(sha256)}')">` +
+                `${shortHash}</button>`
+              : "—");
 
           const kbHtml = item.kb
             ? `<strong>${escapeHtml(item.kb)}</strong><br />`
@@ -378,12 +568,11 @@
             ? `<span class="version-tag">v${escapeHtml(item.version)}` +
               `</span><br />`
             : "";
-          const hashBtnHtml = sha256
-            ? `<button class="hash-btn" ` +
-              `title="${escapeHtml(sha256)}" ` +
-              `onclick="copyHash(this, '${escapeHtml(sha256)}')">` +
-              `${shortHash}</button>`
-            : "—";
+
+          const primaryBtnHtml = isMultiFile
+            ? `<a class="btn btn-primary" href="${escapeHtml(detailsUrl)}" target="_blank" rel="noopener">Archive.org (${itemFiles.length})</a>`
+            : `<a class="btn btn-primary" href="${escapeHtml(downloadUrl)}" target="_blank" rel="noopener">Download</a>
+               <a class="btn btn-secondary" href="${escapeHtml(detailsUrl)}" target="_blank" rel="noopener">Archive.org</a>`;
 
           return `
             <tr>
@@ -393,9 +582,8 @@
               <td>
                 <strong>${escapeHtml(item.title)}</strong>
                 <div class="prod-tags">${prodTagsHtml}</div>
-                <span class="filename">
-                  ${escapeHtml(item.filename)}
-                </span>
+                ${filesHtml}
+                ${notesHtml}
               </td>
               <td>
                 ${kbHtml}
@@ -408,15 +596,10 @@
               <td style="white-space: nowrap;">
                 ${formatBytes(item.size_bytes)}
               </td>
-              <td>${hashBtnHtml}</td>
+              <td>${hashCellHtml}</td>
               <td>
                 <div class="actions">
-                  <a class="btn btn-primary"
-                     href="${escapeHtml(downloadUrl)}"
-                     target="_blank" rel="noopener">Download</a>
-                  <a class="btn btn-secondary"
-                     href="${escapeHtml(detailsUrl)}"
-                     target="_blank" rel="noopener">Archive.org</a>
+                  ${primaryBtnHtml}
                 </div>
               </td>
             </tr>
