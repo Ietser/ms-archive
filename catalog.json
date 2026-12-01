@@ -1,603 +1,113 @@
 [
   {
-    "id": "ms-archive-test-006b-intro-whistler",
-    "category": "test6b",
-    "product": "test6b",
-    "title": "test6b",
-    "filename": "intro-whistler.avi",
-    "kb": null,
-    "architecture": "unknown",
-    "language": "en-US",
-    "added_utc": "2026-11-29T13:46:43Z",
-    "size_bytes": 843768,
-    "hashes": {
-      "sha256": "4b31b3abb353d6bb390bd63b13292069c33122be446eaa5cea1302f486f32e79",
-      "sha1": "3a84e3ee8a6d561a10dfb95940a063d5bc841881",
-      "md5": "47d3eafb2ddb89800291223716ca37b6"
-    },
-    "mirrors": [
-      {
-        "host": "archive.org",
-        "identifier": "ms-archive-test-006b",
-        "details_url": "https://archive.org/details/ms-archive-test-006b",
-        "download_url": "https://archive.org/download/ms-archive-test-006b/intro-whistler.avi"
-      }
-    ]
-  },
-  {
-    "id": "ms-archive-test-final-win7ad",
-    "category": "test-final",
-    "product": "test-final",
-    "title": "test-final",
-    "filename": "win7ad.mp4",
-    "kb": null,
-    "architecture": "unknown",
-    "language": "en-US",
-    "added_utc": "2026-11-29T13:51:50Z",
-    "size_bytes": 3352972,
-    "hashes": {
-      "sha256": "37a75a239a1550d17e1a0740fc807d38b76c70cf0453d75d32a448f40a330f5c",
-      "sha1": "6d888cf3243b45052f1b44fe265d6d474691b126",
-      "md5": "f27696b9d992492a93f16427fcecb81e"
-    },
-    "mirrors": [
-      {
-        "host": "archive.org",
-        "identifier": "ms-archive-test-final",
-        "details_url": "https://archive.org/details/ms-archive-test-final",
-        "download_url": "https://archive.org/download/ms-archive-test-final/win7ad.mp4"
-      }
-    ]
-  },
-  {
-    "id": "ms-archive-test-update-balmer",
-    "category": "test-update",
-    "product": "test, test-update",
+    "id": "ms-archive-test-update-1",
+    "category": "test",
+    "product": "test update1",
     "products": [
-      "test",
-      "test-update"
+      "test update1"
     ],
-    "title": "balmer",
-    "filename": "balmer.mp4",
+    "title": "test update1",
+    "filename": "5 files",
     "kb": null,
-    "version": null,
-    "architecture": "unknown",
-    "language": "en-US",
-    "added_utc": "2026-11-29T14:46:25Z",
-    "size_bytes": 3547806,
+    "version": "update1",
+    "architecture": "x86",
+    "language": "en_US",
+    "notes": "this is a test of the features of update 1",
+    "added_utc": "2026-12-01T06:19:49Z",
+    "size_bytes": 1032673,
     "hashes": {
-      "sha256": "7ef45abe4015c25421b8a47d17a66c826e9a050870926511d2091892bbdb8a1c",
-      "sha1": "a243aa628c7c4b42cf45e61db548122882196ba5",
-      "md5": "5448a1193435567b12f48bc97cfa4d5c"
+      "sha256": "89bfdafd29e322be92cfee851cdd3326fb80776a754deb8cb97b0d3a8d6a929a",
+      "sha1": "a25990e18fb2ddf01a8267667ef83e079a97d3ac",
+      "md5": "3d3b82b80a18fbb30b233b0acb33b0fe"
     },
-    "mirrors": [
+    "files": [
       {
-        "host": "archive.org",
-        "identifier": "ms-archive-test-update",
-        "details_url": "https://archive.org/details/ms-archive-test-update",
-        "download_url": "https://archive.org/download/ms-archive-test-update/balmer.mp4"
+        "filename": "screenshot-01KXNH2X4F337PVKBK111FDNTR.png",
+        "title": "test update1",
+        "kb": null,
+        "version": "update1",
+        "architecture": "x86",
+        "language": "en_US",
+        "notes": "this is a test of the features of update 1",
+        "size_bytes": 436656,
+        "hashes": {
+          "sha256": "89bfdafd29e322be92cfee851cdd3326fb80776a754deb8cb97b0d3a8d6a929a",
+          "sha1": "a25990e18fb2ddf01a8267667ef83e079a97d3ac",
+          "md5": "3d3b82b80a18fbb30b233b0acb33b0fe"
+        },
+        "download_url": "https://archive.org/download/ms-archive-test-update-1/screenshot-01KXNH2X4F337PVKBK111FDNTR.png"
+      },
+      {
+        "filename": "screenshot-01KXNH3A9PMHAQGMZBEFY9YY8M.png",
+        "title": "test update1",
+        "kb": null,
+        "version": "update1",
+        "architecture": "x86",
+        "language": "en_US",
+        "notes": "this is a test of the features of update 1",
+        "size_bytes": 293549,
+        "hashes": {
+          "sha256": "eb194807d6bc8f8fc15248be6ef1eec63f39c463918ba55f22951fee2260715c",
+          "sha1": "15715bbb4abde556ce676fa0f620258acb4ddabe",
+          "md5": "caddd5d8a0d7724a9cc2cd042378ff49"
+        },
+        "download_url": "https://archive.org/download/ms-archive-test-update-1/screenshot-01KXNH3A9PMHAQGMZBEFY9YY8M.png"
+      },
+      {
+        "filename": "screenshot-01KXNH40Y01VVKFYTK4VHKMJTS.png",
+        "title": "test update1",
+        "kb": null,
+        "version": "update1",
+        "architecture": "x86",
+        "language": "en_US",
+        "notes": "this is a test of the features of update 1",
+        "size_bytes": 121085,
+        "hashes": {
+          "sha256": "c127c02a33a536e3c7b9a0d9a99d133507911c19cf58527eb2c7a0981ce8c4ae",
+          "sha1": "a1ba4c4707de3ac6849f22196526507790384049",
+          "md5": "b1bc9221db7ce812284b32fc5f173e8f"
+        },
+        "download_url": "https://archive.org/download/ms-archive-test-update-1/screenshot-01KXNH40Y01VVKFYTK4VHKMJTS.png"
+      },
+      {
+        "filename": "screenshot-01KXNH4RQ9YG10YNRWSG8HTDF9.png",
+        "title": "test update1",
+        "kb": null,
+        "version": "update1",
+        "architecture": "x86",
+        "language": "en_US",
+        "notes": "this is a test of the features of update 1",
+        "size_bytes": 89028,
+        "hashes": {
+          "sha256": "e2ade9e0416e442c85feb6cce919016bd1559cc1f367021a1e87325f919b00f7",
+          "sha1": "36fd618c0b80926ebab1eb349f9a5cae977eb7c2",
+          "md5": "0a8024f1b1bf177257908460d59ef919"
+        },
+        "download_url": "https://archive.org/download/ms-archive-test-update-1/screenshot-01KXNH4RQ9YG10YNRWSG8HTDF9.png"
+      },
+      {
+        "filename": "screenshot-01KXNH57ZXCERZ71M9FAE8ZR51.png",
+        "title": "test update1",
+        "kb": null,
+        "version": "update1",
+        "architecture": "x86",
+        "language": "en_US",
+        "notes": "this is a test of the features of update 1",
+        "size_bytes": 92355,
+        "hashes": {
+          "sha256": "61e38a0cedef4c3dce8206e792ecd5e8310f02f910fa45fb592cbb0ec5623564",
+          "sha1": "aae2554f4c7e74806e3b99ed17155db3b17bfc92",
+          "md5": "e2cec7b5145acfd43bc033100b7efb9d"
+        },
+        "download_url": "https://archive.org/download/ms-archive-test-update-1/screenshot-01KXNH57ZXCERZ71M9FAE8ZR51.png"
       }
-    ]
-  },
-  {
-    "id": "ms-archive-dos-011-86-dos-0.11-scp-oem-scp-cromemco-4fdc",
-    "category": "DOS",
-    "product": "86-DOS",
-    "products": [
-      "86-DOS"
     ],
-    "title": "86-DOS 0.11 (SCP Cromemco 4FDC)",
-    "filename": "86-DOS 0.11 [SCP OEM] [SCP Cromemco 4FDC].txt",
-    "kb": null,
-    "version": null,
-    "architecture": "unknown",
-    "language": "en-US",
-    "added_utc": "2026-11-29T19:07:22Z",
-    "size_bytes": 1438,
-    "hashes": {
-      "sha256": "8a0781bdc0d57db5a9d3a7db37fa3755cf67d68e48a1345411287c6b35dcf5fb",
-      "sha1": "0da735bcb7c7864740a94e86c8be2b1b63080dec",
-      "md5": "a2e975792a761103f3ffe18b2ab67207"
-    },
     "mirrors": [
       {
         "host": "archive.org",
-        "identifier": "ms-archive-dos-011",
-        "details_url": "https://archive.org/details/ms-archive-dos-011",
-        "download_url": "https://archive.org/download/ms-archive-dos-011/86-DOS 0.11 [SCP OEM] [SCP Cromemco 4FDC].txt"
-      }
-    ]
-  },
-  {
-    "id": "ms-archive-dos-011-86-dos-version-0.1-c---serial-11-original-disk---imaging-log",
-    "category": "DOS",
-    "product": "86-DOS",
-    "products": [
-      "86-DOS"
-    ],
-    "title": "86-DOS 0.11 (SCP Cromemco 4FDC)",
-    "filename": "86-DOS Version 0.1-C - Serial #11 (ORIGINAL DISK) - Imaging Log.txt",
-    "kb": null,
-    "version": null,
-    "architecture": "unknown",
-    "language": "en-US",
-    "added_utc": "2026-11-29T19:07:31Z",
-    "size_bytes": 2640,
-    "hashes": {
-      "sha256": "9e3539677417583bc00eb87ba74ff599e6394fc9f96f3dc480a39d02cded9e06",
-      "sha1": "2f3baf058a9a07a43ca8ecf83a357bab7b82cc5d",
-      "md5": "b5ae8c3b2e6a9b2abece78f35a3ca8b0"
-    },
-    "mirrors": [
-      {
-        "host": "archive.org",
-        "identifier": "ms-archive-dos-011",
-        "details_url": "https://archive.org/details/ms-archive-dos-011",
-        "download_url": "https://archive.org/download/ms-archive-dos-011/86-DOS Version 0.1-C - Serial #11 (ORIGINAL DISK) - Imaging Log.txt"
-      }
-    ]
-  },
-  {
-    "id": "ms-archive-dos-011-86-dos-version-0.1-c---serial-11-original-disk",
-    "category": "DOS",
-    "product": "86-DOS",
-    "products": [
-      "86-DOS"
-    ],
-    "title": "86-DOS 0.11 (SCP Cromemco 4FDC)",
-    "filename": "86-DOS Version 0.1-C - Serial #11 (ORIGINAL DISK).dmk",
-    "kb": null,
-    "version": null,
-    "architecture": "unknown",
-    "language": "en-US",
-    "added_utc": "2026-11-29T19:08:03Z",
-    "size_bytes": 411504,
-    "hashes": {
-      "sha256": "23639a007bede4107025ca7fed7781e175a8d0102486613408ce789923fa5496",
-      "sha1": "37907fb860adbc032e83b083ef5d82f9457e68a7",
-      "md5": "2585b9fbdf79596bab5f56082214f6c6"
-    },
-    "mirrors": [
-      {
-        "host": "archive.org",
-        "identifier": "ms-archive-dos-011",
-        "details_url": "https://archive.org/details/ms-archive-dos-011",
-        "download_url": "https://archive.org/download/ms-archive-dos-011/86-DOS Version 0.1-C - Serial #11 (ORIGINAL DISK).dmk"
-      }
-    ]
-  },
-  {
-    "id": "ms-archive-dos-011-86-dos-version-0.1-c---serial-11-original-disk",
-    "category": "DOS",
-    "product": "86-DOS",
-    "products": [
-      "86-DOS"
-    ],
-    "title": "86-DOS 0.11 (SCP Cromemco 4FDC)",
-    "filename": "86-DOS Version 0.1-C - Serial #11 (ORIGINAL DISK).imd",
-    "kb": null,
-    "version": null,
-    "architecture": "unknown",
-    "language": "en-US",
-    "added_utc": "2026-11-29T19:08:09Z",
-    "size_bytes": 32500,
-    "hashes": {
-      "sha256": "76256081776242b1e08af23689332d655ef30993612cc45adba03d7893f19e28",
-      "sha1": "b927af9455df7c543c34a8e0ef39b36bbb9321f2",
-      "md5": "a6dcf95aa0eec58fd7a2d67c88058744"
-    },
-    "mirrors": [
-      {
-        "host": "archive.org",
-        "identifier": "ms-archive-dos-011",
-        "details_url": "https://archive.org/details/ms-archive-dos-011",
-        "download_url": "https://archive.org/download/ms-archive-dos-011/86-DOS Version 0.1-C - Serial #11 (ORIGINAL DISK).imd"
-      }
-    ]
-  },
-  {
-    "id": "ms-archive-dos-011-86-dos-version-0.1-c---serial-11-original-disk",
-    "category": "DOS",
-    "product": "86-DOS",
-    "products": [
-      "86-DOS"
-    ],
-    "title": "86-DOS 0.11 (SCP Cromemco 4FDC)",
-    "filename": "86-DOS Version 0.1-C - Serial #11 (ORIGINAL DISK).img",
-    "kb": null,
-    "version": null,
-    "architecture": "unknown",
-    "language": "en-US",
-    "added_utc": "2026-11-29T19:08:21Z",
-    "size_bytes": 256256,
-    "hashes": {
-      "sha256": "b13687150bffc1a5f587243f77ca28486961a0a81ec6fbefb57a8a5b126c1c7c",
-      "sha1": "3f8673fcf8fd7cf6910644a7695a0ca80251d8a0",
-      "md5": "773e170d5797a0ea726539ef5af3b8a9"
-    },
-    "mirrors": [
-      {
-        "host": "archive.org",
-        "identifier": "ms-archive-dos-011",
-        "details_url": "https://archive.org/details/ms-archive-dos-011",
-        "download_url": "https://archive.org/download/ms-archive-dos-011/86-DOS Version 0.1-C - Serial #11 (ORIGINAL DISK).img"
-      }
-    ]
-  },
-  {
-    "id": "ms-archive-dos-011-86-dos-version-0.1-c---serial-11-original-disk",
-    "category": "DOS",
-    "product": "86-DOS",
-    "products": [
-      "86-DOS"
-    ],
-    "title": "86-DOS 0.11 (SCP Cromemco 4FDC)",
-    "filename": "86-DOS Version 0.1-C - Serial #11 (ORIGINAL DISK).jpg",
-    "kb": null,
-    "version": null,
-    "architecture": "unknown",
-    "language": "en-US",
-    "added_utc": "2026-11-29T19:08:34Z",
-    "size_bytes": 142231,
-    "hashes": {
-      "sha256": "c1ac4fbad3c72dcc21e4500a4ae43c7130eb1076156b1f74196df60a1092d39f",
-      "sha1": "569ce80602fb64ea69247ef0bf6ba26647938910",
-      "md5": "ff896be9cd3fe87390c2b6c0cf77b203"
-    },
-    "mirrors": [
-      {
-        "host": "archive.org",
-        "identifier": "ms-archive-dos-011",
-        "details_url": "https://archive.org/details/ms-archive-dos-011",
-        "download_url": "https://archive.org/download/ms-archive-dos-011/86-DOS Version 0.1-C - Serial #11 (ORIGINAL DISK).jpg"
-      }
-    ]
-  },
-  {
-    "id": "ms-archive-dos-034-86-dos-0.34-scp-oem-scp-cromemco-4fdc",
-    "category": "DOS",
-    "product": "86-DOS",
-    "products": [
-      "86-DOS"
-    ],
-    "title": "86-DOS 0.34 (SCP Cromemco 4FDC)",
-    "filename": "86-DOS 0.34 [SCP OEM] [SCP Cromemco 4FDC].txt",
-    "kb": null,
-    "version": null,
-    "architecture": "unknown",
-    "language": "en-US",
-    "added_utc": "2026-11-29T19:18:55Z",
-    "size_bytes": 1439,
-    "hashes": {
-      "sha256": "de1d16f0ea2447ff8a23862ea48e9dc8ecbb2ba4b7ce7fe75511b8980c19e389",
-      "sha1": "0ff467d4af769198c2c463240c1f8abcb12a3b63",
-      "md5": "e862972ea374a841c62b7dcd093dc3c3"
-    },
-    "mirrors": [
-      {
-        "host": "archive.org",
-        "identifier": "ms-archive-dos-034",
-        "details_url": "https://archive.org/details/ms-archive-dos-034",
-        "download_url": "https://archive.org/download/ms-archive-dos-034/86-DOS 0.34 [SCP OEM] [SCP Cromemco 4FDC].txt"
-      }
-    ]
-  },
-  {
-    "id": "ms-archive-dos-034-86-dos-version-0.34-c---serial-221-original-disk---imaging-log",
-    "category": "DOS",
-    "product": "86-DOS",
-    "products": [
-      "86-DOS"
-    ],
-    "title": "86-DOS 0.34 (SCP Cromemco 4FDC)",
-    "filename": "86-DOS Version 0.34-C - Serial # 221 (ORIGINAL DISK) - Imaging Log.txt",
-    "kb": null,
-    "version": null,
-    "architecture": "unknown",
-    "language": "en-US",
-    "added_utc": "2026-11-29T19:19:40Z",
-    "size_bytes": 2640,
-    "hashes": {
-      "sha256": "7b3804d973a570761b2adb8e0e8c006fe7ac9d950b54f305da1ad768355f32ea",
-      "sha1": "216a510be982d7b8b461f937bc15ce5e58e5e154",
-      "md5": "282b6c7400e57d2edaaac94c16071c1d"
-    },
-    "mirrors": [
-      {
-        "host": "archive.org",
-        "identifier": "ms-archive-dos-034",
-        "details_url": "https://archive.org/details/ms-archive-dos-034",
-        "download_url": "https://archive.org/download/ms-archive-dos-034/86-DOS Version 0.34-C - Serial # 221 (ORIGINAL DISK) - Imaging Log.txt"
-      }
-    ]
-  },
-  {
-    "id": "ms-archive-dos-034-86-dos-version-0.34-c---serial-221-original-disk",
-    "category": "DOS",
-    "product": "86-DOS",
-    "products": [
-      "86-DOS"
-    ],
-    "title": "86-DOS 0.34 (SCP Cromemco 4FDC)",
-    "filename": "86-DOS Version 0.34-C - Serial # 221 (ORIGINAL DISK).dmk",
-    "kb": null,
-    "version": null,
-    "architecture": "unknown",
-    "language": "en-US",
-    "added_utc": "2026-11-29T19:19:57Z",
-    "size_bytes": 411504,
-    "hashes": {
-      "sha256": "e755f672a3acf36a320a66b038f77995959518f9c1a0eaa7b4a942b5c40b3103",
-      "sha1": "e5d7f442d322c8328b2d48f19c1a16f911b44bef",
-      "md5": "1f90a646cfc7b2d8325d0a53f99aae22"
-    },
-    "mirrors": [
-      {
-        "host": "archive.org",
-        "identifier": "ms-archive-dos-034",
-        "details_url": "https://archive.org/details/ms-archive-dos-034",
-        "download_url": "https://archive.org/download/ms-archive-dos-034/86-DOS Version 0.34-C - Serial # 221 (ORIGINAL DISK).dmk"
-      }
-    ]
-  },
-  {
-    "id": "ms-archive-dos-034-86-dos-version-0.34-c---serial-221-original-disk",
-    "category": "DOS",
-    "product": "86-DOS",
-    "products": [
-      "86-DOS"
-    ],
-    "title": "86-DOS 0.34 (SCP Cromemco 4FDC)",
-    "filename": "86-DOS Version 0.34-C - Serial # 221 (ORIGINAL DISK).imd",
-    "kb": null,
-    "version": null,
-    "architecture": "unknown",
-    "language": "en-US",
-    "added_utc": "2026-11-29T19:20:10Z",
-    "size_bytes": 89904,
-    "hashes": {
-      "sha256": "7c15bbdecede632b8e88e561a44c7dba330d563a7b65e759de1c1d5898a8fab7",
-      "sha1": "4d2c2f4a9227faa8fd0e36a6c2bd9d755fa9f6e7",
-      "md5": "a277ac6b42c43f0dcf114f425f17e80d"
-    },
-    "mirrors": [
-      {
-        "host": "archive.org",
-        "identifier": "ms-archive-dos-034",
-        "details_url": "https://archive.org/details/ms-archive-dos-034",
-        "download_url": "https://archive.org/download/ms-archive-dos-034/86-DOS Version 0.34-C - Serial # 221 (ORIGINAL DISK).imd"
-      }
-    ]
-  },
-  {
-    "id": "ms-archive-dos-034-86-dos-version-0.34-c---serial-221-original-disk",
-    "category": "DOS",
-    "product": "86-DOS",
-    "products": [
-      "86-DOS"
-    ],
-    "title": "86-DOS 0.34 (SCP Cromemco 4FDC)",
-    "filename": "86-DOS Version 0.34-C - Serial # 221 (ORIGINAL DISK).img",
-    "kb": null,
-    "version": null,
-    "architecture": "unknown",
-    "language": "en-US",
-    "added_utc": "2026-11-29T19:20:18Z",
-    "size_bytes": 256256,
-    "hashes": {
-      "sha256": "7f78ca22ae67da7a1f32e0ce3c3f19d5f64c42377662513cc01b3dd233466c2b",
-      "sha1": "1d05bf3ab22b19f2bbf8c894225a12ce0177d3be",
-      "md5": "62b14630a97921c307b8b59281e3344f"
-    },
-    "mirrors": [
-      {
-        "host": "archive.org",
-        "identifier": "ms-archive-dos-034",
-        "details_url": "https://archive.org/details/ms-archive-dos-034",
-        "download_url": "https://archive.org/download/ms-archive-dos-034/86-DOS Version 0.34-C - Serial # 221 (ORIGINAL DISK).img"
-      }
-    ]
-  },
-  {
-    "id": "ms-archive-dos-034-86-dos-version-0.34-c---serial-221-original-disk",
-    "category": "DOS",
-    "product": "86-DOS",
-    "products": [
-      "86-DOS"
-    ],
-    "title": "86-DOS 0.34 (SCP Cromemco 4FDC)",
-    "filename": "86-DOS Version 0.34-C - Serial # 221 (ORIGINAL DISK).jpg",
-    "kb": null,
-    "version": null,
-    "architecture": "unknown",
-    "language": "en-US",
-    "added_utc": "2026-11-29T19:20:27Z",
-    "size_bytes": 242278,
-    "hashes": {
-      "sha256": "7c566f9ca736a36dee520a955d8eb27793ba601aab6866ad1510c1addfb26a31",
-      "sha1": "e39626f87b2bce63ccbd013bea1f18a970483a30",
-      "md5": "a3b79f93a75048332856698c6011fc3d"
-    },
-    "mirrors": [
-      {
-        "host": "archive.org",
-        "identifier": "ms-archive-dos-034",
-        "details_url": "https://archive.org/details/ms-archive-dos-034",
-        "download_url": "https://archive.org/download/ms-archive-dos-034/86-DOS Version 0.34-C - Serial # 221 (ORIGINAL DISK).jpg"
-      }
-    ]
-  },
-  {
-    "id": "ms-dos-staging-86-dos-1.0-scp-oem-scp-cromemco-4fdc-4-30-1981",
-    "category": "DOS",
-    "product": "86-DOS",
-    "products": [
-      "86-DOS"
-    ],
-    "title": "86-DOS 1.0 (SCP Cromemco 4FDC) ms-archive-dos-100",
-    "filename": "86-DOS 1.0 [SCP OEM] [SCP Cromemco 4FDC] (4-30-1981).txt",
-    "kb": null,
-    "version": null,
-    "architecture": "unknown",
-    "language": "en-US",
-    "added_utc": "2026-11-29T19:25:01Z",
-    "size_bytes": 1015,
-    "hashes": {
-      "sha256": "9f265b0137895288490536504491a96983eac774fe858f0e1f291dd39471b2f6",
-      "sha1": "22a456e8eb63d218ece7640558df6ad3b2575a68",
-      "md5": "90f55beb98b4009d5a854009237cd3dd"
-    },
-    "mirrors": [
-      {
-        "host": "archive.org",
-        "identifier": "ms-dos-staging",
-        "details_url": "https://archive.org/details/ms-dos-staging",
-        "download_url": "https://archive.org/download/ms-dos-staging/86-DOS 1.0 [SCP OEM] [SCP Cromemco 4FDC] (4-30-1981).txt"
-      }
-    ]
-  },
-  {
-    "id": "ms-dos-staging-86dos",
-    "category": "DOS",
-    "product": "86-DOS",
-    "products": [
-      "86-DOS"
-    ],
-    "title": "86-DOS 1.0 (SCP Cromemco 4FDC) ms-archive-dos-100",
-    "filename": "86dos.imd",
-    "kb": null,
-    "version": null,
-    "architecture": "unknown",
-    "language": "en-US",
-    "added_utc": "2026-11-29T19:25:15Z",
-    "size_bytes": 260652,
-    "hashes": {
-      "sha256": "ae07fb9e15e3f1d3bba8970c858bf659e879ea058b19b4be66173556ef06f4a9",
-      "sha1": "1395d105affcb6746ab5e4e880650e4108a3966d",
-      "md5": "193256b964c824058fd662ad1dcd303a"
-    },
-    "mirrors": [
-      {
-        "host": "archive.org",
-        "identifier": "ms-dos-staging",
-        "details_url": "https://archive.org/details/ms-dos-staging",
-        "download_url": "https://archive.org/download/ms-dos-staging/86dos.imd"
-      }
-    ]
-  },
-  {
-    "id": "ms-dos-staging-files",
-    "category": "DOS",
-    "product": "86-DOS",
-    "products": [
-      "86-DOS"
-    ],
-    "title": "86-DOS 1.0 (SCP Cromemco 4FDC) ms-archive-dos-100",
-    "filename": "Files.zip",
-    "kb": null,
-    "version": null,
-    "architecture": "unknown",
-    "language": "en-US",
-    "added_utc": "2026-11-29T19:25:34Z",
-    "size_bytes": 47151,
-    "hashes": {
-      "sha256": "956cbcf13147028faf808831b25565c2922ad61fb094384e12d423cb1659317c",
-      "sha1": "7c01281ffc32891014acad4afb5161a24f7b3448",
-      "md5": "f6dd7bfa6222484bbcb9770e4691467a"
-    },
-    "mirrors": [
-      {
-        "host": "archive.org",
-        "identifier": "ms-dos-staging",
-        "details_url": "https://archive.org/details/ms-dos-staging",
-        "download_url": "https://archive.org/download/ms-dos-staging/Files.zip"
-      }
-    ]
-  },
-  {
-    "id": "ms-archive-dos-100alt-86-dos-1.0-scp-oem-scp-tarbell-4-30-1981",
-    "category": "DOS",
-    "product": "86-DOS",
-    "products": [
-      "86-DOS"
-    ],
-    "title": "86-DOS 1.0 (SCP Tarbell)",
-    "filename": "86-DOS 1.0 [SCP OEM] [SCP Tarbell] (4-30-1981).txt",
-    "kb": null,
-    "version": null,
-    "architecture": "unknown",
-    "language": "en-US",
-    "added_utc": "2026-11-30T06:10:01Z",
-    "size_bytes": 835,
-    "hashes": {
-      "sha256": "1c6b8a0f3c9681d0e157aceb830bc891d452f0b0acebf7c4eac0c1bcc92f1778",
-      "sha1": "9ec7dbdbe543175c2e2176e0b88a69a829f15dbd",
-      "md5": "19770e640a74bf9cb5e09d229d19e826"
-    },
-    "mirrors": [
-      {
-        "host": "archive.org",
-        "identifier": "ms-archive-dos-100alt",
-        "details_url": "https://archive.org/details/ms-archive-dos-100alt",
-        "download_url": "https://archive.org/download/ms-archive-dos-100alt/86-DOS 1.0 [SCP OEM] [SCP Tarbell] (4-30-1981).txt"
-      }
-    ]
-  },
-  {
-    "id": "ms-archive-dos-100alt-86dos10t",
-    "category": "DOS",
-    "product": "86-DOS",
-    "products": [
-      "86-DOS"
-    ],
-    "title": "86-DOS 1.0 (SCP Tarbell)",
-    "filename": "86dos10t.imd",
-    "kb": null,
-    "version": null,
-    "architecture": "unknown",
-    "language": "en-US",
-    "added_utc": "2026-11-30T06:10:17Z",
-    "size_bytes": 108643,
-    "hashes": {
-      "sha256": "7610d75995c18aca8a49e344e374cda1d7e8cd546bbee3edcf1728e342e148cb",
-      "sha1": "7f4c112fd538be013a359d467d001adf68e09b7c",
-      "md5": "8a8e3d83b4be4a791bef9f47042df131"
-    },
-    "mirrors": [
-      {
-        "host": "archive.org",
-        "identifier": "ms-archive-dos-100alt",
-        "details_url": "https://archive.org/details/ms-archive-dos-100alt",
-        "download_url": "https://archive.org/download/ms-archive-dos-100alt/86dos10t.imd"
-      }
-    ]
-  },
-  {
-    "id": "ms-archive-dos-100alt-files",
-    "category": "DOS",
-    "product": "86-DOS",
-    "products": [
-      "86-DOS"
-    ],
-    "title": "86-DOS 1.0 (SCP Tarbell)",
-    "filename": "files.zip",
-    "kb": null,
-    "version": null,
-    "architecture": "unknown",
-    "language": "en-US",
-    "added_utc": "2026-11-30T06:10:28Z",
-    "size_bytes": 45557,
-    "hashes": {
-      "sha256": "023540fbb48a650628253e3e24fd3195f55b0960af9ba6a98582f352f45985e3",
-      "sha1": "696ad3d7e6ab55a4498370b1702dcbb9dfa3cd44",
-      "md5": "f76341fef7fb34464ede5a42e96c8103"
-    },
-    "mirrors": [
-      {
-        "host": "archive.org",
-        "identifier": "ms-archive-dos-100alt",
-        "details_url": "https://archive.org/details/ms-archive-dos-100alt",
-        "download_url": "https://archive.org/download/ms-archive-dos-100alt/files.zip"
+        "identifier": "ms-archive-test-update-1",
+        "details_url": "https://archive.org/details/ms-archive-test-update-1",
+        "download_url": "https://archive.org/details/ms-archive-test-update-1"
       }
     ]
   }
