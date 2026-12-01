@@ -113,7 +113,24 @@ def save_catalog(entries: list) -> None:
     )
 
 
+def ensure_git_ready(push: bool = False) -> None:
+    if not push:
+        return
+    unmerged = subprocess.run(
+        ["git", "diff", "--name-only", "--diff-filter=U"],
+        capture_output=True,
+        text=True,
+    )
+    if unmerged.stdout.strip():
+        raise RuntimeError(
+            "Git has unresolved merge conflicts in: "
+            f"{', '.join(unmerged.stdout.strip().splitlines())}. "
+            "Resolve them before running with --push."
+        )
+
+
 def git_commit_and_push(commit_message: str, push: bool = False) -> None:
+    ensure_git_ready(push=push)
     subprocess.run(["git", "add", str(CATALOG_PATH)], check=True)
 
     status = subprocess.run(["git", "diff", "--cached", "--quiet"])
@@ -121,7 +138,13 @@ def git_commit_and_push(commit_message: str, push: bool = False) -> None:
         subprocess.run(["git", "commit", "-m", commit_message], check=True)
 
     if push:
-        subprocess.run(["git", "pull", "--rebase", "--autostash"], check=True)
+        pull = subprocess.run(["git", "pull", "--rebase", "--autostash"])
+        if pull.returncode != 0:
+            subprocess.run(["git", "rebase", "--abort"])
+            raise RuntimeError(
+                "git pull --rebase hit a conflict and was aborted safely. "
+                "Your commit is saved locally; resolve remote changes and run 'git push'."
+            )
         subprocess.run(["git", "push"], check=True)
 
 
