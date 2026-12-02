@@ -7,7 +7,7 @@ import tempfile
 import time
 from datetime import datetime, timezone
 from pathlib import Path
-from internetarchive import modify_metadata, upload
+from internetarchive import upload
 from requests.exceptions import RequestException
 
 CATALOG_PATH = Path("catalog.json")
@@ -176,16 +176,23 @@ def upload_with_retry(
                 identifier=item_id,
                 files=files,
                 metadata=metadata,
-                checksum=True,
-                retries=10,
-                retries_sleep=10,
+                checksum=(attempt > 1),
+                retries=5,
+                retries_sleep=5,
                 verbose=True,
                 request_kwargs={"timeout": (30, 300)},
             )
             for r in responses:
                 r.raise_for_status()
             return
-        except (RequestException, TimeoutError, ConnectionError) as exc:
+        except RequestException as exc:
+            status_code = getattr(getattr(exc, "response", None), "status_code", None)
+            if status_code in (401, 403):
+                raise RuntimeError(
+                    f"Archive.org denied access to '{item_id}' (HTTP {status_code}). "
+                    "That identifier may already exist under another account or be taken offline. "
+                    "Pass a different [ia_id] argument."
+                ) from exc
             if attempt == max_attempts:
                 raise
             wait = base_delay * attempt
@@ -366,39 +373,22 @@ def build_item_ia_metadata(
     }
 
 
-def sync_ia_item_metadata(
-    item_id: str,
-    entry: dict,
-    fallback_title: str,
-) -> None:
-    ia_metadata = build_item_ia_metadata(item_id, entry, fallback_title)
-    print(
-        f"Updating Archive.org metadata for '{item_id}'...",
-        flush=True,
-    )
-    res = modify_metadata(identifier=item_id, metadata=ia_metadata)
-    res.raise_for_status()
-
-
-def process_single_file(
+def inspect_file_for_catalog(
     file_path: Path,
-    category: str,
-    products: list,
     title: str,
     item_id: str,
     catalog: list,
-    item_title_override: str | None = None,
     notes: str | None = None,
     arch_override: str | None = None,
     lang_override: str | None = None,
     ver_override: str | None = None,
-) -> bool:
-    print(f"\n[1/3] Hashing & inspecting {file_path.name}...", flush=True)
+) -> dict | None:
+    print(f"Hashing & inspecting {file_path.name}...", flush=True)
     hashes = compute_hashes(file_path)
 
     if catalog_has_sha256(catalog, hashes["sha256"]):
         print(f"Skipping: {file_path.name} (already in catalog)", flush=True)
-        return False
+        return None
 
     size_bytes = file_path.stat().st_size
     extracted = extract_metadata_from_filename(file_path.name)
@@ -422,71 +412,40 @@ def process_single_file(
         else title
     )
 
-    subjects = unique_preserve(
-        ["Microsoft", category, final_arch, final_lang]
-        + products
-        + ([extracted["kb"]] if extracted["kb"] else [])
-    )
-
-    products_str = ", ".join(products)
-    desc_lines = [
-        f"Products: {products_str}",
-        f"Category: {category}",
-        f"Original Filename: {file_path.name}",
-    ]
-    if final_version:
-        desc_lines.append(f"File Version: {final_version}")
-    if final_lang:
-        desc_lines.append(f"Language: {final_lang}")
-    if notes:
-        desc_lines.append(f"Notes: {notes}")
-    desc_lines.append(f"SHA-256: {hashes['sha256']}")
-    desc_lines.append(f"SHA-1: {hashes['sha1']}")
-
-    initial_ia_metadata = {
-        "mediatype": "software",
-        "title": item_title_override or file_title,
-        "creator": "Microsoft Corporation",
-        "subject": subjects,
-        "description": "\n".join(desc_lines),
-    }
-
-    print(
-        f"[2/3] Uploading '{file_path.name}' to Archive.org ({item_id})...",
-        flush=True,
-    )
-    with tempfile.TemporaryDirectory() as tmpdir:
-        sidecar_path = Path(tmpdir) / f"{file_path.name}.sha256"
-        sidecar_path.write_text(
-            f"{hashes['sha256']} *{file_path.name}\n", encoding="utf-8"
-        )
-
-        upload_with_retry(
-            item_id=item_id,
-            files=list((str(file_path), str(sidecar_path))),
-            metadata=initial_ia_metadata,
-        )
-
-    print("[3/3] Updating entry in catalog.json...", flush=True)
     download_url = f"https://archive.org/download/{item_id}/{file_path.name}"
 
-    file_record = {
-        "filename": file_path.name,
-        "title": file_title,
-        "kb": extracted["kb"],
-        "version": final_version,
-        "architecture": final_arch,
-        "language": final_lang,
-        "notes": notes or None,
-        "size_bytes": size_bytes,
-        "hashes": hashes,
-        "download_url": download_url,
+    return {
+        "path": file_path,
+        "record": {
+            "filename": file_path.name,
+            "title": file_title,
+            "kb": extracted["kb"],
+            "version": final_version,
+            "architecture": final_arch,
+            "language": final_lang,
+            "notes": notes or None,
+            "size_bytes": size_bytes,
+            "hashes": hashes,
+            "download_url": download_url,
+        },
     }
 
+
+def upsert_catalog_records(
+    catalog: list,
+    item_id: str,
+    category: str,
+    products: list,
+    file_records: list,
+    item_title_override: str | None = None,
+    notes: str | None = None,
+) -> dict:
+    products_str = ", ".join(products)
     existing_entry = find_catalog_entry_by_item_id(catalog, item_id)
+
     if existing_entry is not None:
         existing_files = get_entry_files(existing_entry)
-        existing_files.append(file_record)
+        existing_files.extend(file_records)
         existing_entry["files"] = existing_files
         existing_entry["products"] = unique_preserve(
             existing_entry.get("products", []) + products
@@ -498,36 +457,42 @@ def process_single_file(
             preferred_title=item_title_override or existing_entry.get("title"),
             shared_notes=notes,
         )
-    else:
-        new_entry = {
-            "id": slugify(item_id),
-            "category": category,
-            "product": products_str,
-            "products": products,
-            "title": item_title_override or file_title,
-            "filename": file_path.name,
-            "kb": extracted["kb"],
-            "version": final_version,
-            "architecture": final_arch,
-            "language": final_lang,
-            "notes": notes or None,
-            "added_utc": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
-            "size_bytes": size_bytes,
-            "hashes": hashes,
-            "files": [file_record],
-            "mirrors": [
-                {
-                    "host": "archive.org",
-                    "identifier": item_id,
-                    "details_url": f"https://archive.org/details/{item_id}",
-                    "download_url": download_url,
-                }
-            ],
-        }
-        catalog.append(new_entry)
+        return existing_entry
 
-    save_catalog(catalog)
-    return True
+    first = file_records[0]
+    new_entry = {
+        "id": slugify(item_id),
+        "category": category,
+        "product": products_str,
+        "products": products,
+        "title": item_title_override or first["title"],
+        "filename": first["filename"],
+        "kb": first["kb"],
+        "version": first["version"],
+        "architecture": first["architecture"],
+        "language": first["language"],
+        "notes": notes or None,
+        "added_utc": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+        "size_bytes": first["size_bytes"],
+        "hashes": first["hashes"],
+        "files": list(file_records),
+        "mirrors": [
+            {
+                "host": "archive.org",
+                "identifier": item_id,
+                "details_url": f"https://archive.org/details/{item_id}",
+                "download_url": first["download_url"],
+            }
+        ],
+    }
+    refresh_catalog_entry_summary(
+        new_entry,
+        item_id=item_id,
+        preferred_title=item_title_override or first["title"],
+        shared_notes=notes,
+    )
+    catalog.append(new_entry)
+    return new_entry
 
 
 def ingest_target(
@@ -545,9 +510,10 @@ def ingest_target(
     if not target_path.exists():
         raise FileNotFoundError(f"Path not found: {target_path}")
 
+    ensure_git_ready(push=git_push)
+
     products = parse_products(product_arg)
     catalog = load_catalog()
-    added_count = 0
 
     if target_path.is_dir():
         files = sorted(
@@ -559,66 +525,87 @@ def ingest_target(
             return
 
         item_id = identifier or slugify(f"ms-{category}-{target_path.name}")
-        batch_title = (
+        fallback_title = (
             f"{', '.join(products)} ({target_path.name})"
             if title.lower() == "auto"
             else title
         )
-        print(
-            f"Batch mode: {len(files)} files -> Archive.org '{item_id}' "
-            f"(1 catalog entry)",
-            flush=True,
-        )
-
-        for idx, f in enumerate(files, start=1):
-            print(f"\n--- File {idx} of {len(files)} ---", flush=True)
-            if process_single_file(
-                f,
-                category,
-                products,
-                title,
-                item_id,
-                catalog,
-                item_title_override=batch_title,
-                notes=notes,
-                arch_override=arch_override,
-                lang_override=lang_override,
-                ver_override=ver_override,
-            ):
-                added_count += 1
-
-        if added_count > 0:
-            entry = find_catalog_entry_by_item_id(catalog, item_id)
-            if entry:
-                sync_ia_item_metadata(item_id, entry, batch_title)
-            git_commit_and_push(
-                f"Batch add {added_count} files ({item_id})", push=git_push
-            )
     else:
+        files = [target_path]
         item_id = identifier or slugify(f"ms-{category}-{target_path.stem}")
-        item_title_override = None if title.lower() == "auto" else title
-        if process_single_file(
-            target_path,
-            category,
-            products,
-            title,
-            item_id,
-            catalog,
-            item_title_override=item_title_override,
+        fallback_title = target_path.stem if title.lower() == "auto" else title
+
+    print(f"\n[1/3] Inspecting {len(files)} file(s)...", flush=True)
+    prepared = []
+    for f in files:
+        inspected = inspect_file_for_catalog(
+            f,
+            title=title,
+            item_id=item_id,
+            catalog=catalog,
             notes=notes,
             arch_override=arch_override,
             lang_override=lang_override,
             ver_override=ver_override,
-        ):
-            added_count = 1
-            entry = find_catalog_entry_by_item_id(catalog, item_id)
-            if entry:
-                sync_ia_item_metadata(item_id, entry, target_path.stem)
-            git_commit_and_push(
-                f"Add {target_path.name} ({item_id})", push=git_push
-            )
+        )
+        if inspected:
+            prepared.append(inspected)
 
-    print(f"\nAll done! Added {added_count} file(s).", flush=True)
+    if not prepared:
+        print("\nNothing new to upload (all files already in catalog).", flush=True)
+        return
+
+    preview_catalog = json.loads(json.dumps(catalog))
+    preview_entry = upsert_catalog_records(
+        preview_catalog,
+        item_id=item_id,
+        category=category,
+        products=products,
+        file_records=[p["record"] for p in prepared],
+        item_title_override=fallback_title if (target_path.is_dir() or title.lower() != "auto") else None,
+        notes=notes,
+    )
+    ia_metadata = build_item_ia_metadata(item_id, preview_entry, fallback_title)
+
+    print(
+        f"\n[2/3] Uploading {len(prepared)} file(s) in a single batch to Archive.org ({item_id})...",
+        flush=True,
+    )
+    with tempfile.TemporaryDirectory() as tmpdir:
+        upload_paths = []
+        for item in prepared:
+            fpath = item["path"]
+            sha256 = item["record"]["hashes"]["sha256"]
+            sidecar_path = Path(tmpdir) / f"{fpath.name}.sha256"
+            sidecar_path.write_text(f"{sha256} *{fpath.name}\n", encoding="utf-8")
+            upload_paths.append(str(fpath))
+            upload_paths.append(str(sidecar_path))
+
+        upload_with_retry(
+            item_id=item_id,
+            files=upload_paths,
+            metadata=ia_metadata,
+        )
+
+    print("\n[3/3] Saving catalog.json...", flush=True)
+    upsert_catalog_records(
+        catalog,
+        item_id=item_id,
+        category=category,
+        products=products,
+        file_records=[p["record"] for p in prepared],
+        item_title_override=fallback_title if (target_path.is_dir() or title.lower() != "auto") else None,
+        notes=notes,
+    )
+    save_catalog(catalog)
+
+    commit_msg = (
+        f"Batch add {len(prepared)} files ({item_id})"
+        if len(prepared) > 1
+        else f"Add {prepared[0]['path'].name} ({item_id})"
+    )
+    git_commit_and_push(commit_msg, push=git_push)
+    print(f"\nAll done! Added {len(prepared)} file(s).", flush=True)
 
 
 def parse_cli_args(raw_args: list) -> tuple:
