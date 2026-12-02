@@ -510,5 +510,85 @@
         "download_url": "https://archive.org/details/msarchive-dos-110"
       }
     ]
+  },
+  {
+    "id": "msarchive-dos-114",
+    "category": "DOS",
+    "product": "86-DOS",
+    "products": [
+      "86-DOS"
+    ],
+    "title": "86-DOS 1.14 (SCP Tarbell)",
+    "filename": "3 files",
+    "kb": null,
+    "version": "1.14",
+    "architecture": "x86",
+    "language": "en_US",
+    "notes": "Compiled: 1981-12-11, THERE IS NO .IMG FILE PRESENT!",
+    "added_utc": "2026-12-02T06:43:18Z",
+    "size_bytes": 238045,
+    "hashes": {
+      "sha256": "a467ac836a8308fc72d6c207c5819c53a133815bba4225d8945f59d9a3b9a51d",
+      "sha1": "cba1f5436a5f29c06e5187870c2a48f2c2c88dca",
+      "md5": "563c06b6e055906a3e8e901781ec5325"
+    },
+    "files": [
+      {
+        "filename": "86-DOS 1.14 [SCP OEM] [SCP Tarbell] (12-11-1981) (8 inch SSSD).txt",
+        "title": "86-DOS 1.14 (SCP Tarbell)",
+        "kb": null,
+        "version": "1.14",
+        "architecture": "x86",
+        "language": "en_US",
+        "notes": "Compiled: 1981-12-11, THERE IS NO .IMG FILE PRESENT!",
+        "size_bytes": 835,
+        "hashes": {
+          "sha256": "a467ac836a8308fc72d6c207c5819c53a133815bba4225d8945f59d9a3b9a51d",
+          "sha1": "cba1f5436a5f29c06e5187870c2a48f2c2c88dca",
+          "md5": "563c06b6e055906a3e8e901781ec5325"
+        },
+        "download_url": "https://archive.org/download/msarchive-dos-114/86-DOS 1.14 [SCP OEM] [SCP Tarbell] (12-11-1981) (8 inch SSSD).txt"
+      },
+      {
+        "filename": "86dos11t.imd",
+        "title": "86-DOS 1.14 (SCP Tarbell)",
+        "kb": null,
+        "version": "1.14",
+        "architecture": "x86",
+        "language": "en_US",
+        "notes": "Compiled: 1981-12-11, THERE IS NO .IMG FILE PRESENT!",
+        "size_bytes": 175703,
+        "hashes": {
+          "sha256": "f0e251fae756bb9df1ef33039c0a990ff9a1ad670d78220594fba7558afbd309",
+          "sha1": "4db761bc5d4dbfb0f17aae4bdd234ac84f835af4",
+          "md5": "07ed4123a5a2656952d734f0472f2486"
+        },
+        "download_url": "https://archive.org/download/msarchive-dos-114/86dos11t.imd"
+      },
+      {
+        "filename": "files.zip",
+        "title": "86-DOS 1.14 (SCP Tarbell)",
+        "kb": null,
+        "version": "1.14",
+        "architecture": "x86",
+        "language": "en_US",
+        "notes": "Compiled: 1981-12-11, THERE IS NO .IMG FILE PRESENT!",
+        "size_bytes": 61507,
+        "hashes": {
+          "sha256": "4b187e6e2853e520eefb7629be7782799099b75a1ec1a1c9b29359f447dde2f4",
+          "sha1": "28d77f95e3c594f07e3f8f783cbe9d8ed8a5a7f6",
+          "md5": "e0962b4f5688dea4d561322e582c2fc6"
+        },
+        "download_url": "https://archive.org/download/msarchive-dos-114/files.zip"
+      }
+    ],
+    "mirrors": [
+      {
+        "host": "archive.org",
+        "identifier": "msarchive-dos-114",
+        "details_url": "https://archive.org/details/msarchive-dos-114",
+        "download_url": "https://archive.org/details/msarchive-dos-114"
+      }
+    ]
   }
 ]
