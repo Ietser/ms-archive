@@ -350,5 +350,85 @@
         "download_url": "https://archive.org/details/msarchive-dos-100"
       }
     ]
+  },
+  {
+    "id": "msarchive-dos-100-tarbell",
+    "category": "DOS",
+    "product": "86-DOS",
+    "products": [
+      "86-DOS"
+    ],
+    "title": "86-DOS 1.0 (SCP Tarbell)",
+    "filename": "3 files",
+    "kb": null,
+    "version": "1.00",
+    "architecture": "x86",
+    "language": "en_US",
+    "notes": "Compiled: 1981-04-30, THERE IS NO .IMG FILE PRESENT!",
+    "added_utc": "2026-12-02T06:24:38Z",
+    "size_bytes": 155035,
+    "hashes": {
+      "sha256": "1c6b8a0f3c9681d0e157aceb830bc891d452f0b0acebf7c4eac0c1bcc92f1778",
+      "sha1": "9ec7dbdbe543175c2e2176e0b88a69a829f15dbd",
+      "md5": "19770e640a74bf9cb5e09d229d19e826"
+    },
+    "files": [
+      {
+        "filename": "86-DOS 1.0 [SCP OEM] [SCP Tarbell] (4-30-1981).txt",
+        "title": "86-DOS 1.0 (SCP Tarbell)",
+        "kb": null,
+        "version": "1.00",
+        "architecture": "x86",
+        "language": "en_US",
+        "notes": "Compiled: 1981-04-30, THERE IS NO .IMG FILE PRESENT!",
+        "size_bytes": 835,
+        "hashes": {
+          "sha256": "1c6b8a0f3c9681d0e157aceb830bc891d452f0b0acebf7c4eac0c1bcc92f1778",
+          "sha1": "9ec7dbdbe543175c2e2176e0b88a69a829f15dbd",
+          "md5": "19770e640a74bf9cb5e09d229d19e826"
+        },
+        "download_url": "https://archive.org/download/msarchive-dos-100-tarbell/86-DOS 1.0 [SCP OEM] [SCP Tarbell] (4-30-1981).txt"
+      },
+      {
+        "filename": "86dos10t.imd",
+        "title": "86-DOS 1.0 (SCP Tarbell)",
+        "kb": null,
+        "version": "1.00",
+        "architecture": "x86",
+        "language": "en_US",
+        "notes": "Compiled: 1981-04-30, THERE IS NO .IMG FILE PRESENT!",
+        "size_bytes": 108643,
+        "hashes": {
+          "sha256": "7610d75995c18aca8a49e344e374cda1d7e8cd546bbee3edcf1728e342e148cb",
+          "sha1": "7f4c112fd538be013a359d467d001adf68e09b7c",
+          "md5": "8a8e3d83b4be4a791bef9f47042df131"
+        },
+        "download_url": "https://archive.org/download/msarchive-dos-100-tarbell/86dos10t.imd"
+      },
+      {
+        "filename": "files.zip",
+        "title": "86-DOS 1.0 (SCP Tarbell)",
+        "kb": null,
+        "version": "1.00",
+        "architecture": "x86",
+        "language": "en_US",
+        "notes": "Compiled: 1981-04-30, THERE IS NO .IMG FILE PRESENT!",
+        "size_bytes": 45557,
+        "hashes": {
+          "sha256": "023540fbb48a650628253e3e24fd3195f55b0960af9ba6a98582f352f45985e3",
+          "sha1": "696ad3d7e6ab55a4498370b1702dcbb9dfa3cd44",
+          "md5": "f76341fef7fb34464ede5a42e96c8103"
+        },
+        "download_url": "https://archive.org/download/msarchive-dos-100-tarbell/files.zip"
+      }
+    ],
+    "mirrors": [
+      {
+        "host": "archive.org",
+        "identifier": "msarchive-dos-100-tarbell",
+        "details_url": "https://archive.org/details/msarchive-dos-100-tarbell",
+        "download_url": "https://archive.org/details/msarchive-dos-100-tarbell"
+      }
+    ]
   }
 ]
