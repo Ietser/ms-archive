@@ -974,5 +974,101 @@
         "download_url": "https://archive.org/details/msarchive-dos-100-source"
       }
     ]
+  },
+  {
+    "id": "msarchive-dos-img-86dos",
+    "category": "DOS",
+    "product": "86-DOS",
+    "products": [
+      "86-DOS"
+    ],
+    "title": "Images of 86-DOS 1.00 physical source code",
+    "filename": "4 files",
+    "kb": null,
+    "version": "1.00",
+    "architecture": "nan",
+    "language": "en_US",
+    "notes": "2 Pictures of the setup he used, a image of the stack and Tim Paterson standing in his workshop with the stack",
+    "added_utc": "2026-12-02T18:07:40Z",
+    "size_bytes": 9463950,
+    "hashes": {
+      "sha256": "5d98b6a7f8b54ab1394f9af08efd66d36ee67a2ecf86bc862f177a964efb5c0c",
+      "sha1": "19c103ef05f64dc057a48949d8834b13592af6f6",
+      "md5": "e001a4a69a83af5781d2c527faa8732f"
+    },
+    "files": [
+      {
+        "filename": "demo1.jpg",
+        "title": "Images of 86-DOS 1.00 physical source code",
+        "kb": null,
+        "version": "1.00",
+        "architecture": "nan",
+        "language": "en_US",
+        "notes": "2 Pictures of the setup he used, a image of the stack and Tim Paterson standing in his workshop with the stack",
+        "size_bytes": 1055867,
+        "hashes": {
+          "sha256": "5d98b6a7f8b54ab1394f9af08efd66d36ee67a2ecf86bc862f177a964efb5c0c",
+          "sha1": "19c103ef05f64dc057a48949d8834b13592af6f6",
+          "md5": "e001a4a69a83af5781d2c527faa8732f"
+        },
+        "download_url": "https://archive.org/download/msarchive-dos-img-86dos/demo1.jpg"
+      },
+      {
+        "filename": "demo2.jpg",
+        "title": "Images of 86-DOS 1.00 physical source code",
+        "kb": null,
+        "version": "1.00",
+        "architecture": "nan",
+        "language": "en_US",
+        "notes": "2 Pictures of the setup he used, a image of the stack and Tim Paterson standing in his workshop with the stack",
+        "size_bytes": 1548059,
+        "hashes": {
+          "sha256": "1d8d67446d25bd7cf1467bbafa277a1074b51e6f13af38bee7f2946682151639",
+          "sha1": "f67a4cc41660616d21645ac0ba924aca2a1e0628",
+          "md5": "771da1616242862f75b79062abd000eb"
+        },
+        "download_url": "https://archive.org/download/msarchive-dos-img-86dos/demo2.jpg"
+      },
+      {
+        "filename": "listings.jpg",
+        "title": "Images of 86-DOS 1.00 physical source code",
+        "kb": null,
+        "version": "1.00",
+        "architecture": "nan",
+        "language": "en_US",
+        "notes": "2 Pictures of the setup he used, a image of the stack and Tim Paterson standing in his workshop with the stack",
+        "size_bytes": 3538832,
+        "hashes": {
+          "sha256": "9992a7f7b8ab80a59a8ab2eff73ffca77f16dfc5e53b39c5f52fea0154f54b79",
+          "sha1": "1b321af108fe99283efd4dabc4cd25d8b309a20f",
+          "md5": "af0ed4bfe51969dc431ba2347835e591"
+        },
+        "download_url": "https://archive.org/download/msarchive-dos-img-86dos/listings.jpg"
+      },
+      {
+        "filename": "paterson_photo.jpg",
+        "title": "Images of 86-DOS 1.00 physical source code",
+        "kb": null,
+        "version": "1.00",
+        "architecture": "nan",
+        "language": "en_US",
+        "notes": "2 Pictures of the setup he used, a image of the stack and Tim Paterson standing in his workshop with the stack",
+        "size_bytes": 3321192,
+        "hashes": {
+          "sha256": "be67d5b5c65ebb8b868972fc3413390f7af0aa6b23cffe109c61eeda8c476038",
+          "sha1": "b4daf24a01a7f7188318e81d878ebe7739c3a280",
+          "md5": "25f2f97065d317f555a81794830d2c16"
+        },
+        "download_url": "https://archive.org/download/msarchive-dos-img-86dos/paterson_photo.jpg"
+      }
+    ],
+    "mirrors": [
+      {
+        "host": "archive.org",
+        "identifier": "msarchive-dos-img-86dos",
+        "details_url": "https://archive.org/details/msarchive-dos-img-86dos",
+        "download_url": "https://archive.org/details/msarchive-dos-img-86dos"
+      }
+    ]
   }
 ]
