@@ -718,5 +718,261 @@
         "download_url": "https://archive.org/details/msarchive-dos-docs-86dos"
       }
     ]
+  },
+  {
+    "id": "msarchive-dos-100-source",
+    "category": "DOS",
+    "product": "86-DOS",
+    "products": [
+      "86-DOS"
+    ],
+    "title": "86-DOS 1.0 Source Listings",
+    "filename": "14 files",
+    "kb": null,
+    "version": null,
+    "architecture": "unknown",
+    "language": "en_US",
+    "notes": "Set of printouts of the 86-DOS 1.0 Source Code",
+    "added_utc": "2026-12-02T06:58:18Z",
+    "size_bytes": 991725598,
+    "hashes": {
+      "sha256": "a945b111ff646a1f3040f208de31eaa6ea3196dfd291db319fec7fb58c6384c5",
+      "sha1": "f2a08045df869430bff7609864ceecd614c32c77",
+      "md5": "2de2d203c4fa1a0d11a5b2fba1187a70"
+    },
+    "files": [
+      {
+        "filename": "86-DOS 1.0 Source Listings.txt",
+        "title": "86-DOS 1.0 Source Listings",
+        "kb": null,
+        "version": null,
+        "architecture": "unknown",
+        "language": "en_US",
+        "notes": "Set of printouts of the 86-DOS 1.0 Source Code",
+        "size_bytes": 356,
+        "hashes": {
+          "sha256": "a945b111ff646a1f3040f208de31eaa6ea3196dfd291db319fec7fb58c6384c5",
+          "sha1": "f2a08045df869430bff7609864ceecd614c32c77",
+          "md5": "2de2d203c4fa1a0d11a5b2fba1187a70"
+        },
+        "download_url": "https://archive.org/download/msarchive-dos-100-source/86-DOS 1.0 Source Listings.txt"
+      },
+      {
+        "filename": "bundle01.pdf",
+        "title": "86-DOS 1.0 Source Listings",
+        "kb": null,
+        "version": null,
+        "architecture": "unknown",
+        "language": "en_US",
+        "notes": "Set of printouts of the 86-DOS 1.0 Source Code",
+        "size_bytes": 106083208,
+        "hashes": {
+          "sha256": "335e483796ed08edd68e8eede7f28248f605a287127b35efee9a75a17f7b6be3",
+          "sha1": "fc897bf1db8faedafd89b0f9d0064302ea422512",
+          "md5": "7a6be67f4c423d1ef12ea88af96e527a"
+        },
+        "download_url": "https://archive.org/download/msarchive-dos-100-source/bundle01.pdf"
+      },
+      {
+        "filename": "bundle02.pdf",
+        "title": "86-DOS 1.0 Source Listings",
+        "kb": null,
+        "version": null,
+        "architecture": "unknown",
+        "language": "en_US",
+        "notes": "Set of printouts of the 86-DOS 1.0 Source Code",
+        "size_bytes": 70943425,
+        "hashes": {
+          "sha256": "f42e0858f495fbac0bd6cbe0e8270a0b6bf417907e9fc54ac5700a309b323709",
+          "sha1": "f4f103fe46cf02aebb2ae5d0bb7db907e6e1eaa5",
+          "md5": "a51a96295acbce319566e769e5f7c69c"
+        },
+        "download_url": "https://archive.org/download/msarchive-dos-100-source/bundle02.pdf"
+      },
+      {
+        "filename": "bundle03.pdf",
+        "title": "86-DOS 1.0 Source Listings",
+        "kb": null,
+        "version": null,
+        "architecture": "unknown",
+        "language": "en_US",
+        "notes": "Set of printouts of the 86-DOS 1.0 Source Code",
+        "size_bytes": 24920723,
+        "hashes": {
+          "sha256": "a7639d51ad222fa74a0279097019ab4147523c0866326e0824fd8e68a26163a6",
+          "sha1": "74f86f6f5c4378e36383157cd6963c780a69ef1b",
+          "md5": "95a6e09877b8edcdf615a7f3eb42d2f4"
+        },
+        "download_url": "https://archive.org/download/msarchive-dos-100-source/bundle03.pdf"
+      },
+      {
+        "filename": "bundle04.pdf",
+        "title": "86-DOS 1.0 Source Listings",
+        "kb": null,
+        "version": null,
+        "architecture": "unknown",
+        "language": "en_US",
+        "notes": "Set of printouts of the 86-DOS 1.0 Source Code",
+        "size_bytes": 69805429,
+        "hashes": {
+          "sha256": "63cfe9275f32632eb7e4ecef9e26604e7cae5bca94001b3aa37f2bddc0f58192",
+          "sha1": "483b790cbb8ade13e9d2b739717fade8022d3db6",
+          "md5": "2b973a20b58dc11892f65bcf7ce6c219"
+        },
+        "download_url": "https://archive.org/download/msarchive-dos-100-source/bundle04.pdf"
+      },
+      {
+        "filename": "bundle05.pdf",
+        "title": "86-DOS 1.0 Source Listings",
+        "kb": null,
+        "version": null,
+        "architecture": "unknown",
+        "language": "en_US",
+        "notes": "Set of printouts of the 86-DOS 1.0 Source Code",
+        "size_bytes": 65339616,
+        "hashes": {
+          "sha256": "b9f82331bcee84b9c8ccb2a50a306c4e05e939aab1b4212dac2f9dc19a2872cd",
+          "sha1": "6781e6dcf607f066917d61e55b6c452839880991",
+          "md5": "fdb846339d0572a27ae064a1758f17ef"
+        },
+        "download_url": "https://archive.org/download/msarchive-dos-100-source/bundle05.pdf"
+      },
+      {
+        "filename": "bundle06.pdf",
+        "title": "86-DOS 1.0 Source Listings",
+        "kb": null,
+        "version": null,
+        "architecture": "unknown",
+        "language": "en_US",
+        "notes": "Set of printouts of the 86-DOS 1.0 Source Code",
+        "size_bytes": 72998688,
+        "hashes": {
+          "sha256": "fce9bfdd5a68032e6f6de4070cda067c3bde58d2d5f899bbfdf11ba326d2bd75",
+          "sha1": "f796d7c63a2949a860440d4d6e0a9706bd4c1289",
+          "md5": "cccc0aef50217a8b200aa52fea33114a"
+        },
+        "download_url": "https://archive.org/download/msarchive-dos-100-source/bundle06.pdf"
+      },
+      {
+        "filename": "bundle07.pdf",
+        "title": "86-DOS 1.0 Source Listings",
+        "kb": null,
+        "version": null,
+        "architecture": "unknown",
+        "language": "en_US",
+        "notes": "Set of printouts of the 86-DOS 1.0 Source Code",
+        "size_bytes": 12243558,
+        "hashes": {
+          "sha256": "a18c786c43807678f5bf0d2a66cd5c700e7c4c6c362f4f8dac29adb588c3607f",
+          "sha1": "292a4e9a457e0658ffae5fa777bc6e0a963ef0c6",
+          "md5": "6ff21d4aa902cb695ed142202df55f16"
+        },
+        "download_url": "https://archive.org/download/msarchive-dos-100-source/bundle07.pdf"
+      },
+      {
+        "filename": "bundle08.pdf",
+        "title": "86-DOS 1.0 Source Listings",
+        "kb": null,
+        "version": null,
+        "architecture": "unknown",
+        "language": "en_US",
+        "notes": "Set of printouts of the 86-DOS 1.0 Source Code",
+        "size_bytes": 38362836,
+        "hashes": {
+          "sha256": "1774a05130d9da9faa579d1430f97c25c997b54fb547ded2130890b70bc3bc59",
+          "sha1": "f666a93e219dca5ed57b347cc57b6f2371d658af",
+          "md5": "a5548ebb8b784bb44da42268fd80c29a"
+        },
+        "download_url": "https://archive.org/download/msarchive-dos-100-source/bundle08.pdf"
+      },
+      {
+        "filename": "bundle09.pdf",
+        "title": "86-DOS 1.0 Source Listings",
+        "kb": null,
+        "version": null,
+        "architecture": "unknown",
+        "language": "en_US",
+        "notes": "Set of printouts of the 86-DOS 1.0 Source Code",
+        "size_bytes": 508264296,
+        "hashes": {
+          "sha256": "bdd07a162b39e124776286cb133844ff338a5147d76d7fd68eb1451303265cf4",
+          "sha1": "93fea45781e4fa17126e5a98ea08ed665904bf26",
+          "md5": "24fc18fad5d5a400a5f7181ebe118bf8"
+        },
+        "download_url": "https://archive.org/download/msarchive-dos-100-source/bundle09.pdf"
+      },
+      {
+        "filename": "bundle10.pdf",
+        "title": "86-DOS 1.0 Source Listings",
+        "kb": null,
+        "version": null,
+        "architecture": "unknown",
+        "language": "en_US",
+        "notes": "Set of printouts of the 86-DOS 1.0 Source Code",
+        "size_bytes": 22132184,
+        "hashes": {
+          "sha256": "70da6333f43e07eda2eea40f5c9efd892d37a789b7ad1fa7cd294a86a901c899",
+          "sha1": "58bcfc73cb2a410f24f2a091e29fc2c48eb6ca3b",
+          "md5": "e060506913ef6423a561868d834fb4e3"
+        },
+        "download_url": "https://archive.org/download/msarchive-dos-100-source/bundle10.pdf"
+      },
+      {
+        "filename": "paterson_listings_printed_files.zip",
+        "title": "86-DOS 1.0 Source Listings",
+        "kb": null,
+        "version": null,
+        "architecture": "unknown",
+        "language": "en_US",
+        "notes": "Set of printouts of the 86-DOS 1.0 Source Code",
+        "size_bytes": 246657,
+        "hashes": {
+          "sha256": "c488f9e0b16af9d7fcf9ffa9e714a9a4f24411187424d4cb796115456704cd2b",
+          "sha1": "da61e15c0712c6c82f32182cfa62cb208d99e965",
+          "md5": "a5116f34cfd09174151f54d82617ab7f"
+        },
+        "download_url": "https://archive.org/download/msarchive-dos-100-source/paterson_listings_printed_files.zip"
+      },
+      {
+        "filename": "paterson_listings_source_code.zip",
+        "title": "86-DOS 1.0 Source Listings",
+        "kb": null,
+        "version": null,
+        "architecture": "unknown",
+        "language": "en_US",
+        "notes": "Set of printouts of the 86-DOS 1.0 Source Code",
+        "size_bytes": 135246,
+        "hashes": {
+          "sha256": "65ca55dba8fa874f0d1c7488eb595f5c942b41757aa0f227ab0d768725f2bdac",
+          "sha1": "0209a3f3bfbb12ea84cad1b7097905c076946da0",
+          "md5": "dd7749c9ccca0356eac62ccb9999aeaf"
+        },
+        "download_url": "https://archive.org/download/msarchive-dos-100-source/paterson_listings_source_code.zip"
+      },
+      {
+        "filename": "paterson_listings_transcription.zip",
+        "title": "86-DOS 1.0 Source Listings",
+        "kb": null,
+        "version": null,
+        "architecture": "unknown",
+        "language": "en_US",
+        "notes": "Set of printouts of the 86-DOS 1.0 Source Code",
+        "size_bytes": 249376,
+        "hashes": {
+          "sha256": "ff6699496c87187f117ad0b35f797d4f94b85e0fab54c3fb91f8e931c9c84c53",
+          "sha1": "0f829cab7a81d0300fdfca9d883be16f0a0c8639",
+          "md5": "fee1d78ff49f074901173af63c5ee52e"
+        },
+        "download_url": "https://archive.org/download/msarchive-dos-100-source/paterson_listings_transcription.zip"
+      }
+    ],
+    "mirrors": [
+      {
+        "host": "archive.org",
+        "identifier": "msarchive-dos-100-source",
+        "details_url": "https://archive.org/details/msarchive-dos-100-source",
+        "download_url": "https://archive.org/details/msarchive-dos-100-source"
+      }
+    ]
   }
 ]
