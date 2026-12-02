@@ -1070,5 +1070,213 @@
         "download_url": "https://archive.org/details/msarchive-dos-img-86dos"
       }
     ]
+  },
+  {
+    "id": "msarchive-dos-86-doc",
+    "category": "DOS",
+    "product": "86-DOS",
+    "products": [
+      "86-DOS"
+    ],
+    "title": "86-DOS Manuals & Docs",
+    "filename": "11 files",
+    "kb": null,
+    "version": "NaN",
+    "architecture": "nan",
+    "language": "en_US",
+    "notes": "86-DOS v0.1 Manual,86-DOS v0.1 Prelimitary, 86-DOS v0.1 Command Interpreter Manual, 86-DOS v0.1 EDLIN Manual, 86-DOS v0.1 Configuration Information for the SCP Cromemco 4FDC & the SCP Tarbell DD, 86-DOS v0.2 Intruction Manual, 86-DOS v0.3 User's Manual, 86-DOS v0.3 Programmer's Manual, 86-DOS v1.0 Addendum, 86-DOS v1.0 Enhancement Summary & 86-DOS v1.0 FCB",
+    "added_utc": "2026-12-02T19:28:49Z",
+    "size_bytes": 8816279,
+    "hashes": {
+      "sha256": "aefdf79e1db832b909967f2e3812fb99ea2db7379e3f2dbedb1ae27c8d6850df",
+      "sha1": "d8c1ff21d1e4cdd5c4a635e9b3f0a2736cb5982a",
+      "md5": "2119487750dbb4e054c40f2651c99de7"
+    },
+    "files": [
+      {
+        "filename": "86-DOS Manual.pdf",
+        "title": "86-DOS Manuals & Docs",
+        "kb": null,
+        "version": "NaN",
+        "architecture": "nan",
+        "language": "en_US",
+        "notes": "86-DOS v0.1 Manual,86-DOS v0.1 Prelimitary, 86-DOS v0.1 Command Interpreter Manual, 86-DOS v0.1 EDLIN Manual, 86-DOS v0.1 Configuration Information for the SCP Cromemco 4FDC & the SCP Tarbell DD, 86-DOS v0.2 Intruction Manual, 86-DOS v0.3 User's Manual, 86-DOS v0.3 Programmer's Manual, 86-DOS v1.0 Addendum, 86-DOS v1.0 Enhancement Summary & 86-DOS v1.0 FCB",
+        "size_bytes": 2190183,
+        "hashes": {
+          "sha256": "aefdf79e1db832b909967f2e3812fb99ea2db7379e3f2dbedb1ae27c8d6850df",
+          "sha1": "d8c1ff21d1e4cdd5c4a635e9b3f0a2736cb5982a",
+          "md5": "2119487750dbb4e054c40f2651c99de7"
+        },
+        "download_url": "https://archive.org/download/msarchive-dos-86-doc/86-DOS Manual.pdf"
+      },
+      {
+        "filename": "Command Interpreter Manual.pdf",
+        "title": "86-DOS Manuals & Docs",
+        "kb": null,
+        "version": "NaN",
+        "architecture": "nan",
+        "language": "en_US",
+        "notes": "86-DOS v0.1 Manual,86-DOS v0.1 Prelimitary, 86-DOS v0.1 Command Interpreter Manual, 86-DOS v0.1 EDLIN Manual, 86-DOS v0.1 Configuration Information for the SCP Cromemco 4FDC & the SCP Tarbell DD, 86-DOS v0.2 Intruction Manual, 86-DOS v0.3 User's Manual, 86-DOS v0.3 Programmer's Manual, 86-DOS v1.0 Addendum, 86-DOS v1.0 Enhancement Summary & 86-DOS v1.0 FCB",
+        "size_bytes": 326198,
+        "hashes": {
+          "sha256": "e4c8668716ebf61ce3b2c17d6c56f1f573284b103c51cf3d6d1acfa7cb556e35",
+          "sha1": "016f5d2712e94b1062d18550fc32f74ec629bef8",
+          "md5": "678d8befc0cc9efa2872db29f558064a"
+        },
+        "download_url": "https://archive.org/download/msarchive-dos-86-doc/Command Interpreter Manual.pdf"
+      },
+      {
+        "filename": "Configuration Information (Cromemco 4FDC).pdf",
+        "title": "86-DOS Manuals & Docs",
+        "kb": null,
+        "version": "NaN",
+        "architecture": "nan",
+        "language": "en_US",
+        "notes": "86-DOS v0.1 Manual,86-DOS v0.1 Prelimitary, 86-DOS v0.1 Command Interpreter Manual, 86-DOS v0.1 EDLIN Manual, 86-DOS v0.1 Configuration Information for the SCP Cromemco 4FDC & the SCP Tarbell DD, 86-DOS v0.2 Intruction Manual, 86-DOS v0.3 User's Manual, 86-DOS v0.3 Programmer's Manual, 86-DOS v1.0 Addendum, 86-DOS v1.0 Enhancement Summary & 86-DOS v1.0 FCB",
+        "size_bytes": 53802,
+        "hashes": {
+          "sha256": "6009cb253389401129f76bb2068174975d79e99b8750ec38adcbb5711b8ffa25",
+          "sha1": "453712bfee1de550cc67a7fa59addeda5e140414",
+          "md5": "3a623b306f5f1449935241759b8db473"
+        },
+        "download_url": "https://archive.org/download/msarchive-dos-86-doc/Configuration Information (Cromemco 4FDC).pdf"
+      },
+      {
+        "filename": "Configuration Information (Tarbell DD).pdf",
+        "title": "86-DOS Manuals & Docs",
+        "kb": null,
+        "version": "NaN",
+        "architecture": "nan",
+        "language": "en_US",
+        "notes": "86-DOS v0.1 Manual,86-DOS v0.1 Prelimitary, 86-DOS v0.1 Command Interpreter Manual, 86-DOS v0.1 EDLIN Manual, 86-DOS v0.1 Configuration Information for the SCP Cromemco 4FDC & the SCP Tarbell DD, 86-DOS v0.2 Intruction Manual, 86-DOS v0.3 User's Manual, 86-DOS v0.3 Programmer's Manual, 86-DOS v1.0 Addendum, 86-DOS v1.0 Enhancement Summary & 86-DOS v1.0 FCB",
+        "size_bytes": 152561,
+        "hashes": {
+          "sha256": "8e1ff6f3b57d4228da467230cbcdcf203781228d2d3f5be063f7bd4e1773198c",
+          "sha1": "376a12b0b7a45ca2e62281fa5b7a5430a42a9130",
+          "md5": "2a064317701b99f19ef1b5513dc7d361"
+        },
+        "download_url": "https://archive.org/download/msarchive-dos-86-doc/Configuration Information (Tarbell DD).pdf"
+      },
+      {
+        "filename": "EDLIN Manual.pdf",
+        "title": "86-DOS Manuals & Docs",
+        "kb": null,
+        "version": "NaN",
+        "architecture": "nan",
+        "language": "en_US",
+        "notes": "86-DOS v0.1 Manual,86-DOS v0.1 Prelimitary, 86-DOS v0.1 Command Interpreter Manual, 86-DOS v0.1 EDLIN Manual, 86-DOS v0.1 Configuration Information for the SCP Cromemco 4FDC & the SCP Tarbell DD, 86-DOS v0.2 Intruction Manual, 86-DOS v0.3 User's Manual, 86-DOS v0.3 Programmer's Manual, 86-DOS v1.0 Addendum, 86-DOS v1.0 Enhancement Summary & 86-DOS v1.0 FCB",
+        "size_bytes": 256922,
+        "hashes": {
+          "sha256": "0ab2907d6aed8586936a066c9cf00d57e8c993e95b8b21e6a56cc586bb079db9",
+          "sha1": "e5acb49a3fae0183a756996dd7bbd8a50db4343a",
+          "md5": "efbfb20cdb0a0c697a3af14accef2a98"
+        },
+        "download_url": "https://archive.org/download/msarchive-dos-86-doc/EDLIN Manual.pdf"
+      },
+      {
+        "filename": "Instruction Manual.pdf",
+        "title": "86-DOS Manuals & Docs",
+        "kb": null,
+        "version": "NaN",
+        "architecture": "nan",
+        "language": "en_US",
+        "notes": "86-DOS v0.1 Manual,86-DOS v0.1 Prelimitary, 86-DOS v0.1 Command Interpreter Manual, 86-DOS v0.1 EDLIN Manual, 86-DOS v0.1 Configuration Information for the SCP Cromemco 4FDC & the SCP Tarbell DD, 86-DOS v0.2 Intruction Manual, 86-DOS v0.3 User's Manual, 86-DOS v0.3 Programmer's Manual, 86-DOS v1.0 Addendum, 86-DOS v1.0 Enhancement Summary & 86-DOS v1.0 FCB",
+        "size_bytes": 1257984,
+        "hashes": {
+          "sha256": "20bd38e7366aa6f00738eac2e41c5752a78cbb0ad8a1f7e14bc441eba0949049",
+          "sha1": "d42cbaa0ed3e7051610c5d3c7ede652e314049a7",
+          "md5": "ada03a237d12e959bca0df3267d74d36"
+        },
+        "download_url": "https://archive.org/download/msarchive-dos-86-doc/Instruction Manual.pdf"
+      },
+      {
+        "filename": "Programmer's Manual.pdf",
+        "title": "86-DOS Manuals & Docs",
+        "kb": null,
+        "version": "NaN",
+        "architecture": "nan",
+        "language": "en_US",
+        "notes": "86-DOS v0.1 Manual,86-DOS v0.1 Prelimitary, 86-DOS v0.1 Command Interpreter Manual, 86-DOS v0.1 EDLIN Manual, 86-DOS v0.1 Configuration Information for the SCP Cromemco 4FDC & the SCP Tarbell DD, 86-DOS v0.2 Intruction Manual, 86-DOS v0.3 User's Manual, 86-DOS v0.3 Programmer's Manual, 86-DOS v1.0 Addendum, 86-DOS v1.0 Enhancement Summary & 86-DOS v1.0 FCB",
+        "size_bytes": 1644381,
+        "hashes": {
+          "sha256": "7d978c706a6045233c69d2d1521a1a24e87c639d2128733b055003db40ecac6f",
+          "sha1": "6ec45c8a47934c18ac6b54437c3bb4313515ca3d",
+          "md5": "dfae83c94c77791961e8bcdd66356106"
+        },
+        "download_url": "https://archive.org/download/msarchive-dos-86-doc/Programmer's Manual.pdf"
+      },
+      {
+        "filename": "User's Manual.pdf",
+        "title": "86-DOS Manuals & Docs",
+        "kb": null,
+        "version": "NaN",
+        "architecture": "nan",
+        "language": "en_US",
+        "notes": "86-DOS v0.1 Manual,86-DOS v0.1 Prelimitary, 86-DOS v0.1 Command Interpreter Manual, 86-DOS v0.1 EDLIN Manual, 86-DOS v0.1 Configuration Information for the SCP Cromemco 4FDC & the SCP Tarbell DD, 86-DOS v0.2 Intruction Manual, 86-DOS v0.3 User's Manual, 86-DOS v0.3 Programmer's Manual, 86-DOS v1.0 Addendum, 86-DOS v1.0 Enhancement Summary & 86-DOS v1.0 FCB",
+        "size_bytes": 2111231,
+        "hashes": {
+          "sha256": "2457cc57b420d03fcdb73b81e4e348617e4c172fbf0c28480a55d7fe37e2deda",
+          "sha1": "d12d0c62bee981ea03979cbd6c520e7bcdb38219",
+          "md5": "a99c5ad048bffdad85694d3bbefa19c6"
+        },
+        "download_url": "https://archive.org/download/msarchive-dos-86-doc/User's Manual.pdf"
+      },
+      {
+        "filename": "Version 1.0 Addendum.pdf",
+        "title": "86-DOS Manuals & Docs",
+        "kb": null,
+        "version": "NaN",
+        "architecture": "nan",
+        "language": "en_US",
+        "notes": "86-DOS v0.1 Manual,86-DOS v0.1 Prelimitary, 86-DOS v0.1 Command Interpreter Manual, 86-DOS v0.1 EDLIN Manual, 86-DOS v0.1 Configuration Information for the SCP Cromemco 4FDC & the SCP Tarbell DD, 86-DOS v0.2 Intruction Manual, 86-DOS v0.3 User's Manual, 86-DOS v0.3 Programmer's Manual, 86-DOS v1.0 Addendum, 86-DOS v1.0 Enhancement Summary & 86-DOS v1.0 FCB",
+        "size_bytes": 667420,
+        "hashes": {
+          "sha256": "6775d57cf61f7d398e84b97a11c2633473fbce81ce14bf4759490890b692b5aa",
+          "sha1": "74d625940fc6f648103c68ce8cc898f8e2482fd8",
+          "md5": "e9242174f206f26f78771e096458a8a2"
+        },
+        "download_url": "https://archive.org/download/msarchive-dos-86-doc/Version 1.0 Addendum.pdf"
+      },
+      {
+        "filename": "Version 1.0 Enhancement Summary.pdf",
+        "title": "86-DOS Manuals & Docs",
+        "kb": null,
+        "version": "NaN",
+        "architecture": "nan",
+        "language": "en_US",
+        "notes": "86-DOS v0.1 Manual,86-DOS v0.1 Prelimitary, 86-DOS v0.1 Command Interpreter Manual, 86-DOS v0.1 EDLIN Manual, 86-DOS v0.1 Configuration Information for the SCP Cromemco 4FDC & the SCP Tarbell DD, 86-DOS v0.2 Intruction Manual, 86-DOS v0.3 User's Manual, 86-DOS v0.3 Programmer's Manual, 86-DOS v1.0 Addendum, 86-DOS v1.0 Enhancement Summary & 86-DOS v1.0 FCB",
+        "size_bytes": 61685,
+        "hashes": {
+          "sha256": "4718490077d1ef72570f57630332282d6c319ba20797a61e28d0e59713d7e1cd",
+          "sha1": "dd62d67496a057a17bc92812120a1a6fa44fa583",
+          "md5": "226070517680294ccfa7566d4894ab4d"
+        },
+        "download_url": "https://archive.org/download/msarchive-dos-86-doc/Version 1.0 Enhancement Summary.pdf"
+      },
+      {
+        "filename": "Version 1.0 FCB.pdf",
+        "title": "86-DOS Manuals & Docs",
+        "kb": null,
+        "version": "NaN",
+        "architecture": "nan",
+        "language": "en_US",
+        "notes": "86-DOS v0.1 Manual,86-DOS v0.1 Prelimitary, 86-DOS v0.1 Command Interpreter Manual, 86-DOS v0.1 EDLIN Manual, 86-DOS v0.1 Configuration Information for the SCP Cromemco 4FDC & the SCP Tarbell DD, 86-DOS v0.2 Intruction Manual, 86-DOS v0.3 User's Manual, 86-DOS v0.3 Programmer's Manual, 86-DOS v1.0 Addendum, 86-DOS v1.0 Enhancement Summary & 86-DOS v1.0 FCB",
+        "size_bytes": 93912,
+        "hashes": {
+          "sha256": "e7d819ab0ec6318508ff1ec961814aca591162e78f135182937c6eeab90a3e9b",
+          "sha1": "afc8191ae1ae4b7776db457a565442f3c59243b9",
+          "md5": "9b2b623f6ae160851f34c8802cd53f29"
+        },
+        "download_url": "https://archive.org/download/msarchive-dos-86-doc/Version 1.0 FCB.pdf"
+      }
+    ],
+    "mirrors": [
+      {
+        "host": "archive.org",
+        "identifier": "msarchive-dos-86-doc",
+        "details_url": "https://archive.org/details/msarchive-dos-86-doc",
+        "download_url": "https://archive.org/details/msarchive-dos-86-doc"
+      }
+    ]
   }
 ]
