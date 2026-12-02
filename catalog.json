@@ -430,5 +430,85 @@
         "download_url": "https://archive.org/details/msarchive-dos-100-tarbell"
       }
     ]
+  },
+  {
+    "id": "msarchive-dos-110",
+    "category": "DOS",
+    "product": "86-DOS",
+    "products": [
+      "86-DOS"
+    ],
+    "title": "86-DOS 1.10 (SCP Cromemco 4FDC)",
+    "filename": "3 files",
+    "kb": null,
+    "version": "1.10",
+    "architecture": "x86",
+    "language": "en_US",
+    "notes": "Compiled: 1981-07-XX, THERE IS NO .IMG FILE PRESENT!",
+    "added_utc": "2026-12-02T06:37:04Z",
+    "size_bytes": 193799,
+    "hashes": {
+      "sha256": "87ee1e580f4f78b7db14364a5e6ec19e83d5bce0d2c5ebd864a220532ab3a651",
+      "sha1": "3f7d34ff730e62f647cc177fe72d0f42e3d8d1f6",
+      "md5": "075d4a2dfca3cb23849f73c8d61ab833"
+    },
+    "files": [
+      {
+        "filename": "86-DOS 1.10 [SCP OEM] [SCP Cromemco 4FDC].txt",
+        "title": "86-DOS 1.10 (SCP Cromemco 4FDC)",
+        "kb": null,
+        "version": "1.10",
+        "architecture": "x86",
+        "language": "en_US",
+        "notes": "Compiled: 1981-07-XX, THERE IS NO .IMG FILE PRESENT!",
+        "size_bytes": 923,
+        "hashes": {
+          "sha256": "87ee1e580f4f78b7db14364a5e6ec19e83d5bce0d2c5ebd864a220532ab3a651",
+          "sha1": "3f7d34ff730e62f647cc177fe72d0f42e3d8d1f6",
+          "md5": "075d4a2dfca3cb23849f73c8d61ab833"
+        },
+        "download_url": "https://archive.org/download/msarchive-dos-110/86-DOS 1.10 [SCP OEM] [SCP Cromemco 4FDC].txt"
+      },
+      {
+        "filename": "86DOS11.IMD",
+        "title": "86-DOS 1.10 (SCP Cromemco 4FDC)",
+        "kb": null,
+        "version": "1.10",
+        "architecture": "x86",
+        "language": "en_US",
+        "notes": "Compiled: 1981-07-XX, THERE IS NO .IMG FILE PRESENT!",
+        "size_bytes": 131518,
+        "hashes": {
+          "sha256": "458f1dcfcb79af1ee6baece0bcb91378ef89e741681b91716c6f7c0c48afd754",
+          "sha1": "d0f9ce82b6d3d912cffc2dacdfad399d7395cf49",
+          "md5": "59f466716c1bde5332088f1daeaae697"
+        },
+        "download_url": "https://archive.org/download/msarchive-dos-110/86DOS11.IMD"
+      },
+      {
+        "filename": "Files.zip",
+        "title": "86-DOS 1.10 (SCP Cromemco 4FDC)",
+        "kb": null,
+        "version": "1.10",
+        "architecture": "x86",
+        "language": "en_US",
+        "notes": "Compiled: 1981-07-XX, THERE IS NO .IMG FILE PRESENT!",
+        "size_bytes": 61358,
+        "hashes": {
+          "sha256": "1904cc4e0dab602128507f0e64f47b70b70f33aade8f3ef5a6f9c8436c515269",
+          "sha1": "dbdd96ef43788dad4f58017b1b51b705416cad6f",
+          "md5": "b6c2c2ee2f9db8d065a383491df7c897"
+        },
+        "download_url": "https://archive.org/download/msarchive-dos-110/Files.zip"
+      }
+    ],
+    "mirrors": [
+      {
+        "host": "archive.org",
+        "identifier": "msarchive-dos-110",
+        "details_url": "https://archive.org/details/msarchive-dos-110",
+        "download_url": "https://archive.org/details/msarchive-dos-110"
+      }
+    ]
   }
 ]
