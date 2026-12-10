@@ -1152,82 +1152,50 @@
     ]
   },
   {
-    "id": "ms-basic-staging",
+    "id": "msarchive-altair-basic",
     "category": "BASIC",
     "product": "Altair Basic",
     "products": [
       "Altair Basic"
     ],
-    "title": "Altair Basic 1.0",
-    "filename": "3 files",
+    "title": "Altair Basic - Every version",
+    "filename": "basic.zip",
     "kb": null,
-    "version": "1.0",
-    "architecture": "x86",
+    "version": "1.0 - 5.0",
+    "architecture": "8-bit",
     "language": "en_US",
-    "notes": "compiled: 1975-03-02",
-    "added_utc": "2026-12-10T16:06:43Z",
-    "size_bytes": 82718,
+    "notes": "I put it in 1 .zip file because it is very difficult to split this up into versions, I did try.",
+    "added_utc": "2026-12-10T19:21:40Z",
+    "size_bytes": 178554801,
     "hashes": {
-      "sha256": "3cbbbbaecc09c2c28c75ae68e335c976282acb213d0fa9353f1e62d1b2d5ae16",
-      "sha1": "95adec800757d8c988a8d110cfd1f1b0eebc925f",
-      "md5": "1fbb6b0cc8a878d1c9787be286e5833d"
+      "sha256": "ef7c7d98d6c61c37176e77d98830ced3930ab074339360557981d0b514f19360",
+      "sha1": "d0d338464cdfb7aedafbecb32f9a192ff3129a2d",
+      "md5": "e3c79470c22c4205923d5ebeb2817bba"
     },
     "files": [
       {
-        "filename": "102631998-03-02.jpg",
-        "title": "Altair Basic 1.0",
+        "filename": "basic.zip",
+        "title": "Altair Basic - Every version",
         "kb": null,
-        "version": "1.0",
-        "architecture": "x86",
+        "version": "1.0 - 5.0",
+        "architecture": "8-bit",
         "language": "en_US",
-        "notes": "compiled: 1975-03-02",
-        "size_bytes": 21033,
+        "notes": "I put it in 1 .zip file because it is very difficult to split this up into versions, I did try.",
+        "size_bytes": 178554801,
         "hashes": {
-          "sha256": "3cbbbbaecc09c2c28c75ae68e335c976282acb213d0fa9353f1e62d1b2d5ae16",
-          "sha1": "95adec800757d8c988a8d110cfd1f1b0eebc925f",
-          "md5": "1fbb6b0cc8a878d1c9787be286e5833d"
+          "sha256": "ef7c7d98d6c61c37176e77d98830ced3930ab074339360557981d0b514f19360",
+          "sha1": "d0d338464cdfb7aedafbecb32f9a192ff3129a2d",
+          "md5": "e3c79470c22c4205923d5ebeb2817bba"
         },
-        "download_url": "https://archive.org/download/ms-basic-staging/102631998-03-02.jpg"
-      },
-      {
-        "filename": "102631998-03-03.jpg",
-        "title": "Altair Basic 1.0",
-        "kb": null,
-        "version": "1.0",
-        "architecture": "x86",
-        "language": "en_US",
-        "notes": "compiled: 1975-03-02",
-        "size_bytes": 57177,
-        "hashes": {
-          "sha256": "f512950088586db823d39364e48bfad252f3833752715f132bfec444f31510bd",
-          "sha1": "c9e28533adf98756530cbae6d1d42e4accb22f2e",
-          "md5": "172b169805360aeb42d3d2b5b586af88"
-        },
-        "download_url": "https://archive.org/download/ms-basic-staging/102631998-03-03.jpg"
-      },
-      {
-        "filename": "BASIC Ver 1-0.tap",
-        "title": "Altair Basic 1.0",
-        "kb": null,
-        "version": "1.0",
-        "architecture": "x86",
-        "language": "en_US",
-        "notes": "compiled: 1975-03-02",
-        "size_bytes": 4508,
-        "hashes": {
-          "sha256": "435bc9d9c789ebf34d952192fb1deb4c8153775c84a6e751b5f743f6ed5a6a50",
-          "sha1": "3c227577be6af0621f7b651aa5f44a5345041add",
-          "md5": "12961a9ad9558d11e5b5daa37d5bd5f0"
-        },
-        "download_url": "https://archive.org/download/ms-basic-staging/BASIC Ver 1-0.tap"
+        "download_url": "https://archive.org/download/msarchive-altair-basic/basic.zip"
       }
     ],
     "mirrors": [
       {
         "host": "archive.org",
-        "identifier": "ms-basic-staging",
-        "details_url": "https://archive.org/details/ms-basic-staging",
-        "download_url": "https://archive.org/details/ms-basic-staging"
+        "identifier": "msarchive-altair-basic",
+        "details_url": "https://archive.org/details/msarchive-altair-basic",
+        "download_url": "https://archive.org/download/msarchive-altair-basic/basic.zip"
       }
     ]
   }
